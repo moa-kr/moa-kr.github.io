@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://moa-kr.github.io/sitemap.xml
-Sitemap: https://moa-kr.github.io/pokemoa/sitemap.xml
+Sitemap: https://pokemoa.co.kr/sitemap.xml
