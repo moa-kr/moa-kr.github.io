@@ -3576,9 +3576,28 @@ var SC = null;
         .then(function (data) {
           self.ready = true;
           if (data) self.apply('/', data, true);
+          else self.seedLocal();
         })
         .catch(function () { self.ready = true; setChip(false); })
         .then(function () { self.listen(); self.pump(); self.watchPeer(); });
+    },
+
+    seedLocal: function () {
+      var app = this.app;
+      if (!app) return;
+      var inputs = document.querySelectorAll('input.chk');
+      for (var i = 0; i < inputs.length; i++) {
+        var k = inputs[i].getAttribute('data-key');
+        if (k && inputs[i].checked) this.send('checks/' + k, 1);
+      }
+      var recs = app.T.recs || [];
+      for (var j = 0; j < recs.length; j++) this.pushRec(recs[j]);
+      if (app.T.active !== null) this.send('live/' + this.devId, { s: app.T.active, t: Date.now() });
+      var bd = app.store.get('baby_birth_date');
+      if (bd) this.send('meta/birthDate', bd);
+      var nm = app.store.get('note_baby_name');
+      if (nm) this.send('meta/babyName', nm);
+      if (app.T.intensity) this.send('meta/intensity', app.T.intensity);
     },
 
     listen: function () {
@@ -3684,10 +3703,10 @@ var SC = null;
 
     applyAll: function (data, full) {
       if (!data) return;
-      if (data.checks !== undefined) this.applyChecks(data.checks || {}, true);
-      if (data.recs !== undefined) this.applyRecs(data.recs || {}, true);
-      if (data.meta !== undefined) this.applyMeta(data.meta || {});
-      if (data.live !== undefined) this.applyLive(data.live || {}, true);
+      this.applyChecks(data.checks || {}, true);
+      this.applyRecs(data.recs || {}, true);
+      this.applyMeta(data.meta || {});
+      this.applyLive(data.live || {}, true);
       if (data.pin && data.pin.salt) this.applyPin(data.pin);
     },
 
