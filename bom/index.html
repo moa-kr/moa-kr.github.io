@@ -1,0 +1,3877 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FBF3E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1E1A18" media="(prefers-color-scheme: dark)">
+<title>꽃봄이 출생 후 체크리스트</title>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="꽃봄이">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%F0%9F%8D%BC%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#FBF3E8;
+    --paper:#FFFDF8;
+    --paper-2:#FFF7EC;
+    --ink:#43362E;
+    --muted:#8B7A6C;
+    --line:#EBDCC8;
+    --line-strong:#DEC9AF;
+    --mint:#5FA995;
+    --mint-soft:#E2F2EC;
+    --mint-ink:#2F6D5F;
+    --peach:#EA7F66;
+    --peach-soft:#FCE7DF;
+    --peach-ink:#9C4632;
+    --sun:#E7B54B;
+    --sun-soft:#FBF0D2;
+    --sun-ink:#8A6414;
+    --danger:#C85741;
+    --shadow:0 14px 34px -24px rgba(90,60,35,.55);
+    --r-lg:26px;
+    --r-md:18px;
+    --r-sm:12px;
+    --font-body:Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+    --font-display:Jua, Pretendard, -apple-system, "Apple SD Gothic Neo", system-ui, sans-serif;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#1E1A18;
+      --paper:#282220;
+      --paper-2:#2F2825;
+      --ink:#F2E8DD;
+      --muted:#B3A396;
+      --line:#3B322C;
+      --line-strong:#4C4139;
+      --mint:#7FC9B4;
+      --mint-soft:#223833;
+      --mint-ink:#9BDCC8;
+      --peach:#F19A83;
+      --peach-soft:#3A2723;
+      --peach-ink:#F7BCA9;
+      --sun:#E7BE63;
+      --sun-soft:#352C1B;
+      --sun-ink:#F0CE86;
+      --danger:#F08A72;
+      --shadow:0 14px 34px -24px rgba(0,0,0,.8);
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:var(--font-body);
+    font-size:15px;
+    line-height:1.6;
+    letter-spacing:-.01em;
+    padding-bottom:calc(40px + env(safe-area-inset-bottom));
+    word-break:keep-all;
+    overflow-wrap:anywhere;
+  }
+  body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    background:
+      radial-gradient(520px 320px at 88% -6%, var(--peach-soft), transparent 70%),
+      radial-gradient(460px 300px at -10% 12%, var(--mint-soft), transparent 72%);
+    opacity:.65;
+    pointer-events:none;
+    z-index:-1;
+  }
+  h1,h2,h3,p,ol,ul{margin:0}
+  ol,ul{padding:0;list-style:none}
+  a{color:inherit}
+  b{font-weight:700}
+  .wrap{
+    width:100%;
+    max-width:880px;
+    margin:0 auto;
+    padding:16px 14px 0;
+  }
+  @media (min-width:760px){
+    .wrap{padding:26px 26px 0}
+    body{font-size:15.5px}
+  }
+
+  /* ---------- cover ---------- */
+  .cover{
+    position:relative;
+    overflow:hidden;
+    border:1px solid var(--line);
+    border-radius:var(--r-lg);
+    background:linear-gradient(158deg, var(--mint-soft) 0%, var(--paper) 46%, var(--paper) 100%);
+    box-shadow:var(--shadow);
+    padding:20px 18px 18px;
+  }
+  .cover::after{
+    content:"";
+    position:absolute;
+    right:-40px; bottom:-52px;
+    width:180px; height:180px;
+    border-radius:50%;
+    background:var(--sun-soft);
+    opacity:.5;
+    pointer-events:none;
+  }
+  .cover-grid{position:relative; z-index:1; display:block}
+  @media (min-width:900px){
+    .cover{padding:26px 26px 22px}
+    .cover-grid{display:grid; grid-template-columns:1.06fr .94fr; gap:24px; align-items:start}
+  }
+  .eyebrow{
+    display:flex; align-items:center; gap:7px;
+    font-size:12.5px; font-weight:600; color:var(--mint-ink);
+    letter-spacing:.02em;
+  }
+  .eyebrow .pill{
+    display:inline-block;
+    padding:2px 9px 3px;
+    border-radius:999px;
+    background:var(--paper);
+    border:1px solid var(--line);
+    font-size:11.5px;
+    color:var(--muted);
+  }
+  .eyebrow .dotsep{color:var(--line-strong)}
+  .cover h1{
+    font-family:var(--font-display);
+    font-size:clamp(26px, 7.6vw, 38px);
+    line-height:1.18;
+    font-weight:400;
+    letter-spacing:-.02em;
+    margin:10px 0 8px;
+    padding-right:56px;
+  }
+  @media (min-width:900px){ .cover h1{padding-right:0} }
+  .lede{
+    font-size:13px;
+    color:var(--muted);
+    line-height:1.55;
+    max-width:34ch;
+  }
+  .bottle{
+    position:absolute;
+    top:14px; right:12px;
+    width:38px; height:52px;
+    transform:rotate(9deg);
+    z-index:0;
+  }
+  @media (min-width:900px){
+    .bottle{display:none}
+  }
+
+  /* progress */
+  .prog{margin-top:16px}
+  .prog-head{
+    display:flex; align-items:baseline; justify-content:space-between; gap:10px;
+    font-size:12.5px; color:var(--muted);
+  }
+  .prog-head .big{font-family:var(--font-display); font-size:19px; color:var(--ink); letter-spacing:0}
+  .prog-head .big b{color:var(--mint-ink); font-size:23px}
+  .prog-head .pct{font-weight:700; color:var(--mint-ink); font-variant-numeric:tabular-nums}
+  .bar{
+    position:relative;
+    height:12px;
+    border-radius:999px;
+    background:var(--paper);
+    border:1px solid var(--line);
+    margin-top:8px;
+    overflow:hidden;
+  }
+  .bar i{
+    display:block; height:100%; width:0%;
+    border-radius:999px;
+    background:linear-gradient(90deg, var(--mint), var(--mint) 60%, var(--sun));
+    transition:width .35s ease;
+  }
+  .steps{
+    display:grid;
+    grid-template-columns:repeat(8, minmax(0,1fr));
+    gap:5px;
+    margin-top:10px;
+  }
+  .dot{
+    appearance:none;
+    -webkit-appearance:none;
+    border:1px solid var(--line);
+    background:var(--paper);
+    color:var(--muted);
+    font-family:var(--font-display);
+    font-size:11.5px;
+    line-height:1;
+    height:26px;
+    border-radius:8px;
+    cursor:pointer;
+    padding:0;
+    transition:background .2s, color .2s, border-color .2s;
+  }
+  .dot.partial{background:var(--mint-soft); color:var(--mint-ink); border-color:var(--mint)}
+  .dot.full{background:var(--mint); color:#fff; border-color:var(--mint)}
+  @media (prefers-color-scheme: dark){ .dot.full{color:#12211D} }
+  .dot:focus-visible{outline:2px solid var(--mint); outline-offset:2px}
+
+  /* ---------- dday card ---------- */
+  .dday{
+    position:relative;
+    margin-top:18px;
+    padding:14px 13px 13px 20px;
+    background:var(--paper);
+    border:1.5px dashed var(--mint);
+    border-radius:var(--r-md);
+  }
+  @media (min-width:900px){ .dday{margin-top:4px} }
+  .dday::before{
+    content:"";
+    position:absolute;
+    left:7px; top:36px;
+    width:9px; height:9px;
+    border-radius:50%;
+    background:var(--bg);
+    border:1.5px dashed var(--mint);
+  }
+  .dday-top{
+    display:flex; align-items:flex-end; justify-content:space-between; gap:12px;
+  }
+  .date-field{min-width:0; flex:1 1 auto}
+  .date-field > label{
+    display:block;
+    font-size:11px; font-weight:700; letter-spacing:.06em;
+    color:var(--muted);
+    margin-bottom:3px;
+  }
+  .date-line{display:flex; align-items:center; gap:6px; min-width:0}
+  #birthDate{
+    min-width:0;
+    flex:1 1 auto;
+    max-width:190px;
+    font-family:var(--font-body);
+    font-size:14px;
+    font-weight:600;
+    color:var(--ink);
+    background:var(--paper-2);
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:8px 8px;
+    min-height:42px;
+  }
+  #birthDate:focus-visible{outline:2px solid var(--mint); outline-offset:1px}
+  .clear{
+    flex:0 0 auto;
+    width:28px; height:28px;
+    border-radius:50%;
+    border:1px solid var(--line);
+    background:var(--paper-2);
+    color:var(--muted);
+    font-size:15px;
+    line-height:1;
+    cursor:pointer;
+    padding:0;
+  }
+  .clear:hover{color:var(--danger); border-color:var(--danger)}
+  .dday-num{text-align:right; flex:0 0 auto}
+  .dday-num .big{
+    display:block;
+    font-family:var(--font-display);
+    font-size:31px;
+    line-height:1;
+    color:var(--peach);
+    letter-spacing:-.01em;
+    font-variant-numeric:tabular-nums;
+  }
+  .dday-num .cap{display:block; font-size:10.5px; color:var(--muted); margin-top:4px}
+  .base{
+    margin-top:9px;
+    font-size:11.5px;
+    color:var(--muted);
+    line-height:1.5;
+  }
+  .ms-row{
+    display:grid;
+    grid-template-columns:repeat(6, minmax(0,1fr));
+    gap:6px;
+    margin-top:11px;
+  }
+  .ms{grid-column:span 2}
+  .ms:nth-child(n+4){grid-column:span 3}
+  @media (min-width:520px){
+    .ms-row{grid-template-columns:repeat(5, minmax(0,1fr))}
+    .ms, .ms:nth-child(n+4){grid-column:auto}
+  }
+  .ms{
+    min-width:0;
+    border-radius:11px;
+    border:1px solid var(--line);
+    background:var(--paper-2);
+    padding:7px 5px 8px;
+    text-align:center;
+  }
+  .ms .ms-l{display:block; font-size:10.5px; font-weight:700; color:var(--muted); letter-spacing:.01em}
+  .ms .ms-d{
+    display:block;
+    font-family:var(--font-display);
+    font-size:15.5px;
+    line-height:1.25;
+    color:var(--mint-ink);
+    font-variant-numeric:tabular-nums;
+  }
+  .ms .ms-c{display:block; font-size:9.5px; color:var(--muted); line-height:1.3; margin-top:1px}
+  .ms:nth-child(2n){background:var(--mint-soft); border-color:transparent}
+  .ms:nth-child(2n) .ms-d{color:var(--mint-ink)}
+  .ms:nth-child(3n){background:var(--peach-soft); border-color:transparent}
+  .ms:nth-child(3n) .ms-d{color:var(--peach-ink)}
+  .ms.past, .ms.past:nth-child(2n), .ms.past:nth-child(3n){border-color:var(--danger); background:var(--peach-soft)}
+  .ms.past .ms-d, .ms.past:nth-child(2n) .ms-d, .ms.past:nth-child(3n) .ms-d{color:var(--danger)}
+  @media (prefers-color-scheme: dark){
+    .ms:nth-child(2n){background:var(--mint-soft)}
+    .ms:nth-child(3n){background:var(--peach-soft)}
+  }
+  .name-row{
+    display:flex; align-items:center; gap:8px;
+    margin-top:9px;
+    padding-top:8px;
+    border-top:1px dotted var(--line);
+    min-width:0;
+  }
+  .name-row label{
+    flex:0 0 auto;
+    font-size:10.5px; font-weight:700; letter-spacing:.05em;
+    color:var(--muted);
+  }
+  #babyNameInput{
+    flex:1 1 auto; min-width:0;
+    font-family:var(--font-display);
+    font-size:14px;
+    color:var(--ink);
+    background:transparent;
+    border:0;
+    border-bottom:1px dashed var(--line-strong);
+    border-radius:0;
+    padding:2px 2px 3px;
+  }
+  #babyNameInput::placeholder{color:var(--muted); opacity:.7}
+  #babyNameInput:focus-visible{outline:none; border-bottom-color:var(--mint)}
+
+  /* ---------- index card / summary ---------- */
+  .card{
+    position:relative;
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-radius:var(--r-lg);
+    padding:18px 16px 16px;
+    margin-top:14px;
+    box-shadow:var(--shadow);
+  }
+  .brief-card{padding-top:24px}
+  .brief-card::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    border-radius:var(--r-lg);
+    background:repeating-linear-gradient(to bottom, transparent 0 29px, var(--line) 29px 30px);
+    opacity:.3;
+    pointer-events:none;
+    -webkit-mask-image:linear-gradient(to bottom, transparent 0, #000 30px, #000 46px, transparent 84px);
+    mask-image:linear-gradient(to bottom, transparent 0, #000 30px, #000 46px, transparent 84px);
+  }
+  .tape{
+    position:absolute;
+    top:-9px; left:50%;
+    width:74px; height:20px;
+    margin-left:-37px;
+    background:var(--sun-soft);
+    border:1px solid var(--line);
+    transform:rotate(-2.5deg);
+    opacity:.95;
+    border-radius:2px;
+  }
+  .tape::after{
+    content:"";
+    position:absolute; inset:0;
+    background:repeating-linear-gradient(90deg, transparent 0 5px, rgba(0,0,0,.035) 5px 6px);
+  }
+  .card h2{
+    position:relative;
+    font-family:var(--font-display);
+    font-weight:400;
+    font-size:17.5px;
+    letter-spacing:-.01em;
+    display:flex; align-items:center; gap:8px;
+    margin-bottom:10px;
+  }
+  .card h2 .em{font-size:15px}
+  .brief{position:relative; display:grid; gap:9px; max-width:70ch}
+  .brief li{
+    display:grid;
+    grid-template-columns:22px minmax(0,1fr);
+    gap:9px;
+    font-size:13.6px;
+    line-height:1.55;
+  }
+  .brief li .num{
+    display:flex; align-items:center; justify-content:center;
+    width:22px; height:22px;
+    border-radius:50%;
+    font-size:11px; font-weight:700;
+    background:var(--mint-soft);
+    color:var(--mint-ink);
+    margin-top:1px;
+  }
+  .brief li:nth-child(2) .num{background:var(--peach-soft); color:var(--peach-ink)}
+  .brief li:nth-child(3) .num{background:var(--sun-soft); color:var(--sun-ink)}
+  .brief b{color:var(--ink); background:linear-gradient(transparent 62%, var(--sun-soft) 62%); padding:0 1px}
+  .chips{position:relative; display:flex; flex-wrap:wrap; gap:6px; margin-top:14px}
+  .chip-badge{
+    display:inline-flex; align-items:baseline; gap:4px;
+    font-size:11.5px;
+    padding:4px 9px 5px;
+    border-radius:999px;
+    background:var(--paper-2);
+    border:1px solid var(--line);
+    color:var(--muted);
+  }
+  .chip-badge b{font-weight:700; color:var(--peach-ink); font-size:11px}
+  .brief-foot{
+    position:relative;
+    margin-top:12px;
+    font-size:11.5px;
+    color:var(--muted);
+    max-width:70ch;
+  }
+  .brief-foot a{color:var(--mint-ink); text-decoration:none; border-bottom:1px solid currentColor}
+
+  /* ---------- filters ---------- */
+  .filters-wrap{
+    position:sticky;
+    top:calc(env(safe-area-inset-top, 0px) + var(--tab-h, 58px));
+    z-index:20;
+    margin:16px -14px 0;
+    padding:9px 14px 8px;
+    background:color-mix(in srgb, var(--bg) 88%, transparent);
+    -webkit-backdrop-filter:blur(10px);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  @supports not (backdrop-filter: blur(2px)){
+    .filters-wrap{background:var(--bg)}
+  }
+  @media (min-width:760px){ .filters-wrap{margin:18px -26px 0; padding:10px 26px 9px} }
+  .filters{
+    display:flex;
+    gap:6px;
+    overflow-x:auto;
+    scrollbar-width:none;
+    -ms-overflow-style:none;
+    padding-bottom:2px;
+    min-width:0;
+  }
+  .filters::-webkit-scrollbar{display:none}
+  .chip{
+    flex:0 0 auto;
+    appearance:none;
+    -webkit-appearance:none;
+    display:inline-flex; align-items:center; gap:4px;
+    font-family:var(--font-body);
+    font-size:12.5px;
+    font-weight:600;
+    color:var(--muted);
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-radius:999px;
+    padding:7px 12px;
+    cursor:pointer;
+    min-height:34px;
+    transition:background .18s, color .18s, border-color .18s;
+  }
+  .chip b{font-size:11px; color:var(--muted); font-variant-numeric:tabular-nums}
+  .chip[aria-pressed="true"]{
+    background:var(--ink);
+    border-color:var(--ink);
+    color:var(--bg);
+  }
+  .chip[aria-pressed="true"] b{color:var(--bg); opacity:.75}
+  @media (prefers-color-scheme: dark){
+    .chip[aria-pressed="true"]{background:var(--mint); border-color:var(--mint); color:#14201C}
+    .chip[aria-pressed="true"] b{color:#14201C}
+  }
+  .chip:focus-visible{outline:2px solid var(--mint); outline-offset:2px}
+  @media (min-width:760px){
+    .filters{flex-wrap:wrap; overflow:visible}
+  }
+
+  /* ---------- stages ---------- */
+  .stage{
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-radius:var(--r-lg);
+    margin-top:12px;
+    padding:15px 14px 13px;
+    box-shadow:var(--shadow);
+    min-width:0;
+  }
+  @media (min-width:760px){ .stage{padding:18px 20px 16px} }
+  .stage-h{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    min-width:0;
+    padding-bottom:10px;
+    border-bottom:1px solid var(--line);
+  }
+  .step{
+    flex:0 0 auto;
+    display:flex; align-items:center; justify-content:center;
+    width:34px; height:34px;
+    border-radius:50% 50% 46% 54% / 52% 48% 52% 48%;
+    background:var(--mint-soft);
+    color:var(--mint-ink);
+    font-family:var(--font-display);
+    font-size:17px;
+    line-height:1;
+  }
+  .stage[data-stage="3"] .step,
+  .stage[data-stage="6"] .step{background:var(--peach-soft); color:var(--peach-ink)}
+  .stage[data-stage="5"] .step,
+  .stage[data-stage="7"] .step{background:var(--sun-soft); color:var(--sun-ink)}
+  .stage-h .stage-t{min-width:0; flex:1 1 auto}
+  .stage-h h2{
+    font-family:var(--font-display);
+    font-weight:400;
+    font-size:16.5px;
+    line-height:1.3;
+    letter-spacing:-.01em;
+  }
+  .stage-h .sub{
+    font-size:11px;
+    color:var(--muted);
+    letter-spacing:.01em;
+    margin-top:1px;
+  }
+  .stage-h .count{
+    flex:0 0 auto;
+    font-size:11.5px;
+    font-weight:700;
+    color:var(--muted);
+    font-variant-numeric:tabular-nums;
+    background:var(--paper-2);
+    border:1px solid var(--line);
+    border-radius:999px;
+    padding:3px 9px;
+  }
+  .stage.is-done .count{background:var(--mint); border-color:var(--mint); color:#fff}
+  @media (prefers-color-scheme: dark){ .stage.is-done .count{color:#14201C} }
+  .items{padding-top:4px}
+  .item{
+    position:relative;
+    display:grid;
+    grid-template-columns:24px minmax(0,1fr) auto;
+    gap:10px;
+    align-items:start;
+    padding:11px 4px 11px 0;
+    border-bottom:1px dotted var(--line);
+    cursor:pointer;
+    border-radius:8px;
+    min-width:0;
+    transition:background .16s;
+  }
+  .item:last-child{border-bottom:0}
+  .item:hover{background:color-mix(in srgb, var(--mint-soft) 42%, transparent)}
+  .item .chk{
+    position:absolute;
+    opacity:0;
+    width:1px; height:1px;
+    margin:0;
+  }
+  .item .box{
+    grid-column:1;
+    display:block;
+    width:24px; height:24px;
+    margin-top:1px;
+    border:2px solid var(--line-strong);
+    border-radius:8px;
+    background:var(--paper);
+    position:relative;
+    transition:background .16s, border-color .16s, transform .16s;
+  }
+  .item .box::after{
+    content:"";
+    position:absolute;
+    left:7px; top:3px;
+    width:6px; height:11px;
+    border-right:2.5px solid #fff;
+    border-bottom:2.5px solid #fff;
+    transform:rotate(40deg) scale(.2);
+    opacity:0;
+    transition:transform .16s, opacity .16s;
+  }
+  @media (prefers-color-scheme: dark){
+    .item .box::after{border-color:#14201C}
+  }
+  .item .chk:checked + .box{
+    background:var(--mint);
+    border-color:var(--mint);
+    transform:scale(.96);
+  }
+  .item .chk:checked + .box::after{transform:rotate(40deg) scale(1); opacity:1}
+  .item .chk:focus-visible + .box{outline:2px solid var(--peach); outline-offset:2px}
+  .item .body{min-width:0; display:block}
+  .item .t{
+    display:block;
+    font-size:13.6px;
+    font-weight:600;
+    line-height:1.45;
+    letter-spacing:-.01em;
+  }
+  .item .n{
+    display:block;
+    font-size:11.8px;
+    color:var(--muted);
+    line-height:1.55;
+    margin-top:3px;
+  }
+  .item .n a{
+    color:var(--mint-ink);
+    text-decoration:underline;
+    text-decoration-thickness:1px;
+    text-underline-offset:2px;
+  }
+  .item .n a:active{opacity:.7}
+  .item.done .t{color:var(--muted); text-decoration:line-through; text-decoration-color:var(--line-strong)}
+  .item.done .n{opacity:.6}
+  .item .due{
+    flex:0 0 auto;
+    align-self:start;
+    font-size:10.5px;
+    font-weight:700;
+    color:var(--peach-ink);
+    background:var(--peach-soft);
+    border-radius:6px;
+    padding:2px 6px 3px;
+    margin-top:2px;
+    white-space:nowrap;
+    letter-spacing:0;
+  }
+  .item.sub{
+    margin-left:14px;
+    padding-left:10px;
+    border-left:1.5px dashed var(--line-strong);
+    border-radius:0;
+  }
+  .item.sub .t{font-weight:500; font-size:13px}
+  .item.sub .box{width:21px; height:21px; border-radius:7px}
+  .item.sub .box::after{left:6px; top:2px; width:5px; height:9px}
+  .item.sub .due{padding:1px 5px 2px}
+  .stage-note{
+    margin-top:10px;
+    font-size:11.8px;
+    line-height:1.6;
+    color:var(--muted);
+    background:var(--paper-2);
+    border:1px solid var(--line);
+    border-left:3px solid var(--sun);
+    border-radius:4px 10px 10px 4px;
+    padding:8px 10px;
+  }
+  .stage-note.warn{
+    border-left-color:var(--danger);
+    color:var(--ink);
+    background:var(--peach-soft);
+  }
+  .stage-note b{color:var(--ink)}
+  .prep{
+    margin-top:10px;
+    font-size:11.8px;
+    color:var(--ink);
+    background:var(--mint-soft);
+    border-radius:10px;
+    padding:9px 11px;
+    line-height:1.6;
+  }
+  .prep .k{
+    display:inline-block;
+    font-size:10px; font-weight:700;
+    color:var(--mint-ink);
+    background:var(--paper);
+    border-radius:5px;
+    padding:1px 6px;
+    margin-right:5px;
+    vertical-align:1px;
+  }
+
+  /* ---------- extras ---------- */
+  .extra{margin-top:14px}
+  .extra .card{margin-top:0}
+  .due-list{display:grid; gap:7px; margin-top:4px}
+  .due-row{
+    display:grid;
+    grid-template-columns:56px minmax(0,1fr);
+    gap:10px;
+    align-items:start;
+    padding:9px 2px;
+    border-bottom:1px dotted var(--line);
+  }
+  .due-row:last-child{border-bottom:0}
+  .due-row .b{
+    display:flex; align-items:center; justify-content:center;
+    font-family:var(--font-display);
+    font-size:11.5px;
+    color:var(--peach-ink);
+    background:var(--peach-soft);
+    border-radius:8px;
+    padding:4px 2px;
+    margin-top:1px;
+    line-height:1.2;
+    letter-spacing:-.02em;
+  }
+  .due-row .b.now{color:var(--mint-ink); background:var(--mint-soft)}
+  .due-row .t{display:block; font-size:13.2px; font-weight:600; line-height:1.4}
+  .due-row .l{display:block; font-size:11.5px; color:var(--muted); margin-top:2px; line-height:1.5}
+
+  .check-list{display:grid; gap:8px; margin-top:4px}
+  .check-row{
+    display:grid;
+    grid-template-columns:20px minmax(0,1fr);
+    gap:9px;
+    align-items:start;
+    padding:9px 0;
+    border-bottom:1px dotted var(--line);
+    font-size:12.8px;
+    line-height:1.55;
+  }
+  .check-row:last-child{border-bottom:0}
+  .check-row .qn{
+    font-family:var(--font-display);
+    font-size:12px;
+    color:var(--muted);
+    padding-top:1px;
+  }
+  .check-row .ask{display:block; font-weight:600; color:var(--ink)}
+  .check-row .to{display:block; font-size:11.5px; color:var(--muted); margin-top:2px}
+  .check-row a{color:var(--mint-ink); text-decoration:none; font-weight:600; border-bottom:1px solid color-mix(in srgb, var(--mint) 45%, transparent)}
+
+  .tel-list{display:grid; gap:0; margin-top:2px}
+  .tel-row{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    padding:11px 2px;
+    border-bottom:1px dotted var(--line);
+    min-width:0;
+  }
+  .tel-row:last-child{border-bottom:0}
+  .tel-row .nm{min-width:0; font-size:12.8px; line-height:1.4}
+  .tel-row .nm span{display:block; font-size:10.8px; color:var(--muted); margin-top:2px}
+  .tel-row a{
+    flex:0 0 auto;
+    display:inline-flex; align-items:center; gap:5px;
+    font-size:12.3px;
+    font-weight:700;
+    font-variant-numeric:tabular-nums;
+    color:var(--mint-ink);
+    background:var(--mint-soft);
+    border:1px solid color-mix(in srgb, var(--mint) 30%, transparent);
+    border-radius:999px;
+    padding:6px 11px;
+    text-decoration:none;
+    white-space:nowrap;
+  }
+  .tel-row a:active{transform:scale(.97)}
+  .tel-row a .ico{font-size:11px}
+
+  .site-links{display:flex; flex-wrap:wrap; gap:6px; margin-top:11px}
+  .site-links a{
+    font-size:11.5px;
+    font-weight:600;
+    color:var(--mint-ink);
+    background:var(--paper-2);
+    border:1px solid var(--line);
+    border-radius:999px;
+    padding:6px 10px;
+    text-decoration:none;
+  }
+
+  .empty{
+    text-align:center;
+    padding:38px 16px;
+    color:var(--muted);
+    font-size:13px;
+    background:var(--paper);
+    border:1px dashed var(--line-strong);
+    border-radius:var(--r-lg);
+    margin-top:12px;
+  }
+  .empty .e{display:block; font-size:26px; margin-bottom:6px}
+
+  .all-done{
+    display:flex; align-items:center; gap:12px;
+    margin-top:12px;
+    padding:14px 16px;
+    border-radius:var(--r-md);
+    background:linear-gradient(135deg, var(--mint-soft), var(--sun-soft));
+    border:1px solid var(--mint);
+  }
+  .all-done .e{font-size:24px}
+  .all-done b{font-family:var(--font-display); font-weight:400; font-size:16px; display:block}
+  .all-done span.s{font-size:11.8px; color:var(--muted)}
+
+  footer{
+    margin-top:20px;
+    padding:18px 4px 0;
+    border-top:1px solid var(--line);
+    font-size:11px;
+    color:var(--muted);
+    line-height:1.7;
+  }
+  footer .heart{color:var(--peach)}
+
+  /* ---------- top tabs ---------- */
+  .tabbar{
+    position:sticky;
+    top:env(safe-area-inset-top, 0px);
+    z-index:40;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:4px;
+    margin:0 0 12px;
+    padding:6px;
+    border:1px solid var(--line);
+    border-radius:999px;
+    background:color-mix(in srgb, var(--bg) 90%, transparent);
+    -webkit-backdrop-filter:blur(12px);
+    backdrop-filter:blur(12px);
+    box-shadow:0 10px 26px -20px rgba(90,60,35,.85);
+  }
+  @supports not (backdrop-filter: blur(2px)){
+    .tabbar{background:var(--bg)}
+  }
+  .tabbar button{
+    appearance:none;
+    -webkit-appearance:none;
+    display:flex; align-items:center; justify-content:center; gap:4px;
+    min-width:0;
+    min-height:44px;
+    padding:0 4px;
+    border:0;
+    border-radius:999px;
+    background:transparent;
+    color:var(--muted);
+    font-family:var(--font-body);
+    font-size:clamp(11.5px, 3.4vw, 13.5px);
+    font-weight:700;
+    letter-spacing:-.02em;
+    cursor:pointer;
+    white-space:nowrap;
+    transition:background .18s, color .18s;
+  }
+  .tabbar button[aria-selected="true"]{
+    background:var(--ink);
+    color:var(--bg);
+    box-shadow:0 2px 8px -5px rgba(0,0,0,.5);
+  }
+  .tabbar button:focus-visible{outline:2px solid var(--mint); outline-offset:2px}
+  @media (prefers-color-scheme: dark){
+    .tabbar button[aria-selected="true"]{background:var(--mint); color:#14201C}
+  }
+  .tabbar .live-pip{
+    display:none;
+    width:6px; height:6px;
+    border-radius:50%;
+    background:var(--peach);
+    flex:0 0 auto;
+  }
+  .tabbar button.has-live .live-pip{display:inline-block; animation:tpulse 1.4s ease-in-out infinite}
+  @keyframes tpulse{
+    0%,100%{opacity:.35; transform:scale(.8)}
+    50%{opacity:1; transform:scale(1.2)}
+  }
+
+  /* ---------- contraction timer ---------- */
+  .t-hero{
+    position:relative;
+    overflow:hidden;
+    border:1px solid var(--line);
+    border-radius:var(--r-lg);
+    background:linear-gradient(168deg, var(--paper) 0%, var(--paper-2) 100%);
+    box-shadow:var(--shadow);
+    padding:16px 14px 14px;
+    text-align:center;
+    transition:background .3s, border-color .3s;
+  }
+  .t-hero::after{
+    content:"";
+    position:absolute;
+    left:-30px; top:-40px;
+    width:150px; height:150px;
+    border-radius:50%;
+    background:var(--mint-soft);
+    opacity:.45;
+    pointer-events:none;
+  }
+  .t-hero > *{position:relative; z-index:1}
+  .t-hero.is-live{
+    border-color:color-mix(in srgb, var(--peach) 55%, var(--line));
+    background:linear-gradient(168deg, var(--peach-soft) 0%, var(--paper) 78%);
+  }
+  .t-hero.is-live::after{background:var(--peach-soft); opacity:.7}
+  .t-eyebrow{
+    display:inline-flex; align-items:center; gap:6px;
+    font-size:11px; font-weight:700; letter-spacing:.06em;
+    color:var(--muted);
+  }
+  .t-eyebrow .live-dot{
+    width:7px; height:7px; border-radius:50%;
+    background:var(--line-strong);
+    flex:0 0 auto;
+  }
+  .t-hero.is-live .t-eyebrow{color:var(--peach-ink)}
+  .t-hero.is-live .t-eyebrow .live-dot{background:var(--peach); animation:tpulse 1.4s ease-in-out infinite}
+
+  .stop{
+    appearance:none;
+    -webkit-appearance:none;
+    display:flex; flex-direction:column; align-items:center; justify-content:center;
+    width:min(64vw, 216px);
+    height:min(64vw, 216px);
+    margin:14px auto 12px;
+    padding:0;
+    border:0;
+    border-radius:50%;
+    background:radial-gradient(circle at 50% 32%, var(--mint-soft), var(--paper) 80%);
+    box-shadow:0 0 0 7px var(--paper), 0 0 0 8.5px var(--line), 0 20px 34px -24px rgba(90,60,35,.75);
+    color:var(--ink);
+    cursor:pointer;
+    -webkit-tap-highlight-color:transparent;
+    touch-action:manipulation;
+    transition:transform .12s ease, box-shadow .25s ease, background .3s ease;
+  }
+  .stop:active{transform:scale(.975)}
+  .stop:focus-visible{outline:3px solid var(--peach); outline-offset:7px}
+  .stop .stop-state{
+    font-size:11px; font-weight:700; letter-spacing:.1em;
+    color:var(--mint-ink);
+  }
+  .stop .stop-time{
+    display:block;
+    font-family:"JetBrains Mono", var(--font-body);
+    font-variant-numeric:tabular-nums;
+    font-feature-settings:"tnum";
+    font-size:clamp(34px, 11.5vw, 46px);
+    font-weight:700;
+    line-height:1.1;
+    letter-spacing:-.02em;
+    margin:3px 0 2px;
+  }
+  .stop .stop-time.long{font-size:clamp(24px, 8.4vw, 34px)}
+  .stop .stop-action{font-family:var(--font-display); font-size:16px; line-height:1.2}
+  .t-hero.is-live .stop{
+    background:radial-gradient(circle at 50% 30%, var(--paper), var(--peach-soft) 82%);
+    box-shadow:0 0 0 7px var(--paper), 0 0 0 10px var(--peach), 0 20px 34px -22px rgba(200,90,60,.6);
+  }
+  .t-hero.is-live .stop-state,
+  .t-hero.is-live .stop-action{color:var(--peach-ink)}
+  @media (prefers-color-scheme: dark){
+    .stop{background:radial-gradient(circle at 50% 32%, var(--mint-soft), var(--paper) 82%)}
+    .t-hero.is-live .stop{background:radial-gradient(circle at 50% 30%, var(--peach-soft), var(--paper) 84%)}
+  }
+  .stop-hint{font-size:11.5px; color:var(--muted); line-height:1.5}
+
+  .int-row{
+    display:flex; align-items:center; justify-content:center; gap:9px;
+    flex-wrap:wrap;
+    margin-top:12px;
+  }
+  .int-label{font-size:11px; font-weight:700; color:var(--muted); letter-spacing:.02em}
+  .seg{
+    display:inline-flex; gap:2px; padding:3px;
+    border-radius:999px;
+    background:var(--paper);
+    border:1px solid var(--line);
+  }
+  .seg button{
+    appearance:none;
+    -webkit-appearance:none;
+    min-width:46px; height:32px;
+    padding:0 12px;
+    border:0; border-radius:999px;
+    background:transparent;
+    color:var(--muted);
+    font-family:var(--font-body);
+    font-size:13px; font-weight:700;
+    cursor:pointer;
+    transition:background .16s, color .16s;
+  }
+  .seg button:focus-visible{outline:2px solid var(--mint); outline-offset:2px}
+  .seg button[data-int="약"][aria-pressed="true"]{background:var(--mint-soft); color:var(--mint-ink)}
+  .seg button[data-int="중"][aria-pressed="true"]{background:var(--sun-soft); color:var(--sun-ink)}
+  .seg button[data-int="강"][aria-pressed="true"]{background:var(--peach-soft); color:var(--peach-ink)}
+  .int-note{margin-top:6px; font-size:10.5px; color:var(--muted); line-height:1.4}
+  .cancel-link{
+    display:block;
+    margin:8px auto 0;
+    padding:7px 12px;
+    border:0; background:transparent;
+    color:var(--muted);
+    font-family:var(--font-body);
+    font-size:11.5px; font-weight:600;
+    text-decoration:underline;
+    text-underline-offset:3px;
+    cursor:pointer;
+  }
+  .t-msg{
+    display:inline-block;
+    margin-top:10px;
+    padding:6px 13px;
+    border-radius:999px;
+    background:var(--mint-soft);
+    color:var(--mint-ink);
+    font-size:12px; font-weight:600;
+    line-height:1.4;
+  }
+
+  .sum-grid{
+    display:grid;
+    grid-template-columns:repeat(3, minmax(0,1fr));
+    gap:7px;
+    margin-top:2px;
+  }
+  .sum-cell{
+    min-width:0;
+    border:1px solid var(--line);
+    background:var(--paper-2);
+    border-radius:14px;
+    padding:10px 5px 9px;
+    text-align:center;
+  }
+  .sum-cell .sv{
+    display:block;
+    font-family:var(--font-display);
+    font-size:20px;
+    line-height:1.15;
+    color:var(--ink);
+    font-variant-numeric:tabular-nums;
+  }
+  .sum-cell:nth-child(2) .sv{color:var(--peach-ink)}
+  .sum-cell:nth-child(3) .sv{color:var(--mint-ink)}
+  .sum-cell .sl{display:block; font-size:10.5px; color:var(--muted); margin-top:3px; line-height:1.3}
+  .rule-alert{
+    display:flex; align-items:flex-start; gap:9px;
+    margin-top:11px;
+    padding:11px 12px;
+    border-radius:14px;
+    background:var(--sun-soft);
+    border:1px solid color-mix(in srgb, var(--sun) 70%, transparent);
+    text-align:left;
+  }
+  .rule-alert .ra-e{font-size:17px; line-height:1.25; flex:0 0 auto}
+  .rule-alert .ra-t{
+    display:block;
+    font-family:var(--font-display);
+    font-size:14.5px;
+    line-height:1.3;
+    color:var(--sun-ink);
+  }
+  .rule-alert .ra-s{display:block; font-size:11.7px; line-height:1.55; color:var(--ink); margin-top:3px}
+  .rule-alert.hot{background:var(--peach-soft); border-color:var(--peach)}
+  .rule-alert.hot .ra-t{color:var(--peach-ink)}
+  .sum-foot{margin-top:9px; font-size:11px; color:var(--muted); line-height:1.55; font-variant-numeric:tabular-nums}
+
+  .call-grid{display:grid; gap:8px; margin-top:2px}
+  @media (min-width:520px){ .call-grid{grid-template-columns:1fr 1fr} }
+  .call{
+    display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px;
+    min-height:62px;
+    padding:12px 10px;
+    border-radius:16px;
+    background:var(--mint-soft);
+    border:1px solid color-mix(in srgb, var(--mint) 42%, transparent);
+    text-decoration:none;
+    transition:transform .12s ease;
+  }
+  .call:active{transform:scale(.985)}
+  .call .c-l{font-size:10.8px; font-weight:700; color:var(--mint-ink); letter-spacing:.02em}
+  .call .c-n{
+    font-family:var(--font-display);
+    font-size:21px;
+    line-height:1.2;
+    color:var(--mint-ink);
+    font-variant-numeric:tabular-nums;
+  }
+  .call.night{background:var(--peach-soft); border-color:color-mix(in srgb, var(--peach) 42%, transparent)}
+  .call.night .c-l, .call.night .c-n{color:var(--peach-ink)}
+  .call-note{margin-top:11px; font-size:11.7px; line-height:1.65; color:var(--muted)}
+  .call-note b{color:var(--ink)}
+
+  .card-note{margin-top:11px; font-size:11.5px; line-height:1.6; color:var(--muted)}
+  .card-note b{color:var(--ink)}
+
+  .rule-grid{display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:7px; margin-top:2px}
+  .rule{
+    border-radius:16px;
+    padding:12px 6px 10px;
+    text-align:center;
+    background:var(--mint-soft);
+    border:1px dashed color-mix(in srgb, var(--mint) 48%, transparent);
+    min-width:0;
+  }
+  .rule:nth-child(2){background:var(--sun-soft); border-color:color-mix(in srgb, var(--sun) 55%, transparent)}
+  .rule:nth-child(3){background:var(--peach-soft); border-color:color-mix(in srgb, var(--peach) 48%, transparent)}
+  .rule .rn{display:block; font-family:var(--font-display); font-size:29px; line-height:1; color:var(--mint-ink)}
+  .rule:nth-child(2) .rn{color:var(--sun-ink)}
+  .rule:nth-child(3) .rn{color:var(--peach-ink)}
+  .rule .rt{display:block; font-size:11.7px; font-weight:700; margin-top:3px; line-height:1.3}
+  .rule .rc{display:block; font-size:10px; color:var(--muted); margin-top:1px; line-height:1.3}
+
+  .cmp{
+    width:100%;
+    table-layout:fixed;
+    border-collapse:separate;
+    border-spacing:0;
+    border:1px solid var(--line);
+    border-radius:14px;
+    overflow:hidden;
+  }
+  .cmp th, .cmp td{
+    padding:8px 7px;
+    text-align:left;
+    vertical-align:top;
+    font-weight:400;
+    line-height:1.45;
+    border-top:1px solid var(--line);
+  }
+  .cmp thead th{
+    border-top:0;
+    background:var(--paper-2);
+    font-size:10.8px; font-weight:700;
+    color:var(--muted);
+    letter-spacing:.02em;
+  }
+  .cmp thead th:nth-child(2){color:var(--mint-ink)}
+  .cmp thead th:nth-child(3){color:var(--peach-ink)}
+  .cmp tbody th{
+    width:56px;
+    font-size:10.5px; font-weight:700;
+    color:var(--muted);
+    background:var(--paper-2);
+    white-space:nowrap;
+  }
+  .cmp tbody td{font-size:11.4px; color:var(--ink)}
+  .cmp tbody td:last-child{color:var(--peach-ink); font-weight:600}
+
+  .rec-head{display:flex; align-items:center; justify-content:space-between; gap:10px; margin-bottom:6px}
+  .rec-head h2{margin-bottom:0}
+  .rec-n{
+    font-size:10.5px; font-weight:700;
+    color:var(--muted);
+    background:var(--paper-2);
+    border:1px solid var(--line);
+    border-radius:999px;
+    padding:2px 8px 3px;
+    margin-left:2px;
+    font-variant-numeric:tabular-nums;
+  }
+  .reset{
+    appearance:none;
+    border:1px solid var(--line);
+    background:var(--paper-2);
+    color:var(--muted);
+    font-family:var(--font-body);
+    font-size:11px; font-weight:700;
+    border-radius:999px;
+    padding:6px 10px;
+    cursor:pointer;
+    white-space:nowrap;
+    flex:0 0 auto;
+  }
+  .reset:hover{color:var(--danger); border-color:var(--danger)}
+  .confirm-box{
+    margin:8px 0 4px;
+    padding:10px 12px;
+    border-radius:12px;
+    background:var(--peach-soft);
+    border:1px solid var(--peach);
+  }
+  .confirm-box p{font-size:11.8px; line-height:1.5; color:var(--ink)}
+  .confirm-box .row{display:flex; gap:6px; margin-top:8px; flex-wrap:wrap}
+  .mini{
+    appearance:none;
+    border:1px solid var(--line);
+    background:var(--paper);
+    color:var(--ink);
+    font-family:var(--font-body);
+    font-size:12px; font-weight:700;
+    border-radius:999px;
+    padding:7px 14px;
+    min-height:34px;
+    cursor:pointer;
+  }
+  .mini.tiny{padding:4px 10px; font-size:11px; min-height:29px}
+  .mini.danger{background:var(--danger); border-color:var(--danger); color:#fff}
+  @media (prefers-color-scheme: dark){ .mini.danger{color:#1E1A18} }
+
+  .rec-list{display:grid; gap:0; margin-top:2px}
+  .rec-date{
+    font-size:10.5px; font-weight:700;
+    color:var(--muted);
+    letter-spacing:.04em;
+    padding:10px 2px 4px;
+    border-bottom:1px solid var(--line);
+  }
+  .rec-list > .rec-date:first-child{padding-top:4px}
+  .rec{
+    display:flex; align-items:center; justify-content:space-between; gap:8px;
+    padding:10px 2px;
+    border-bottom:1px dotted var(--line);
+    min-width:0;
+  }
+  .rec:last-child{border-bottom:0}
+  .rec-main{display:flex; align-items:center; gap:12px; min-width:0; flex:1 1 auto}
+  .rec-a{min-width:0}
+  .rec-a .rt{
+    display:block;
+    font-size:14.5px; font-weight:700;
+    line-height:1.25;
+    font-variant-numeric:tabular-nums;
+    letter-spacing:0;
+  }
+  .rec-a .rs{
+    display:block;
+    font-size:10.8px;
+    color:var(--muted);
+    margin-top:1px;
+    font-variant-numeric:tabular-nums;
+    line-height:1.4;
+  }
+  .rec-b{text-align:right; flex:0 0 auto}
+  .rec-b .rd{
+    display:block;
+    font-family:var(--font-display);
+    font-size:16px;
+    line-height:1.2;
+    color:var(--peach-ink);
+    font-variant-numeric:tabular-nums;
+  }
+  .rec-b .rl{display:block; font-size:9.5px; color:var(--muted); margin-top:1px}
+  .rec-tools{display:flex; align-items:center; gap:4px; flex:0 0 auto}
+  .int-badge{
+    appearance:none;
+    min-width:32px; height:30px;
+    padding:0 8px;
+    border-radius:9px;
+    border:1px solid var(--line);
+    background:var(--paper-2);
+    color:var(--muted);
+    font-family:var(--font-body);
+    font-size:11.5px; font-weight:700;
+    cursor:pointer;
+  }
+  .int-badge[data-int="약"]{background:var(--mint-soft); color:var(--mint-ink); border-color:color-mix(in srgb, var(--mint) 40%, transparent)}
+  .int-badge[data-int="중"]{background:var(--sun-soft); color:var(--sun-ink); border-color:color-mix(in srgb, var(--sun) 45%, transparent)}
+  .int-badge[data-int="강"]{background:var(--peach-soft); color:var(--peach-ink); border-color:color-mix(in srgb, var(--peach) 45%, transparent)}
+  .int-badge:focus-visible{outline:2px solid var(--mint); outline-offset:2px}
+  .rec-del{
+    appearance:none;
+    width:30px; height:30px;
+    padding:0;
+    border-radius:50%;
+    border:1px solid var(--line);
+    background:transparent;
+    color:var(--muted);
+    font-size:12px; line-height:1;
+    cursor:pointer;
+  }
+  .rec-del:hover{color:var(--danger); border-color:var(--danger)}
+  .rec-empty{
+    text-align:center;
+    padding:20px 8px;
+    font-size:12.3px;
+    color:var(--muted);
+    line-height:1.6;
+  }
+  .rec-foot{margin-top:10px; font-size:10.8px; line-height:1.55; color:var(--muted)}
+
+  .t-foot{
+    margin-top:16px;
+    padding:2px 4px 0;
+    border-top:1px solid var(--line);
+    font-size:10.8px;
+    line-height:1.7;
+    color:var(--muted);
+  }
+  .t-foot p + p{margin-top:4px}
+
+  .sr{position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; border:0}
+
+  [hidden]{display:none !important}
+  @media (prefers-reduced-motion: reduce){
+    *{transition:none !important; animation:none !important}
+  }
+
+  /* ---------- 잠금 화면 ---------- */
+  body.is-locked{overflow:hidden; padding-bottom:0}
+  #lockRoot{
+    position:fixed; inset:0; z-index:60;
+    display:flex; align-items:center; justify-content:center;
+    padding:20px 16px calc(20px + env(safe-area-inset-bottom));
+    background:
+      radial-gradient(680px 420px at 88% -10%, var(--peach-soft), transparent 70%),
+      radial-gradient(560px 380px at -12% 8%, var(--mint-soft), transparent 72%),
+      var(--bg);
+    overflow:auto;
+  }
+  #lockRoot[hidden]{display:none !important}
+  .lock-card{
+    width:100%; max-width:358px;
+    background:var(--paper); border:1px solid var(--line);
+    border-radius:var(--r-lg); box-shadow:var(--shadow);
+    padding:24px 20px 16px; text-align:center;
+  }
+  .lock-badge{
+    width:54px; height:54px; margin:0 auto 10px; border-radius:17px;
+    background:var(--mint-soft); display:grid; place-items:center; font-size:27px; line-height:1;
+  }
+  .lock-title{
+    font-family:var(--font-display); font-weight:400; font-size:26px;
+    line-height:1.2; color:var(--ink); letter-spacing:-.02em;
+  }
+  .lock-title em{font-style:normal; color:var(--mint-ink)}
+  .lock-sub{margin-top:8px; font-size:12.5px; color:var(--muted); line-height:1.65}
+  .bio{
+    width:100%; margin-top:16px; border:0; border-radius:16px;
+    background:var(--mint); color:#FFFDF8; font:inherit; font-weight:700; font-size:15px;
+    padding:15px 16px; display:flex; align-items:center; justify-content:center; gap:8px;
+    cursor:pointer; box-shadow:0 12px 24px -16px rgba(47,109,95,.95);
+  }
+  .bio:active{transform:scale(.985)}
+  .bio[hidden]{display:none !important}
+  .bio-ico{font-size:18px}
+  .pin-area{margin-top:14px}
+  .pin-dots{display:flex; justify-content:center; gap:10px; height:14px; margin:2px 0 12px}
+  .pin-dots i{width:11px; height:11px; border-radius:50%; background:var(--line-strong); display:block; transition:background .12s}
+  .pin-dots i.on{background:var(--mint)}
+  .pin-pad{display:grid; grid-template-columns:repeat(3,1fr); gap:8px}
+  .pin-pad button{
+    border:1px solid var(--line); background:var(--paper-2); color:var(--ink);
+    border-radius:14px; font:inherit; font-size:19px; font-weight:600; padding:13px 0;
+    cursor:pointer; font-variant-numeric:tabular-nums;
+  }
+  .pin-pad button:active{background:var(--mint-soft)}
+  .pin-pad button.ghost{font-size:12.5px; font-weight:600; color:var(--muted)}
+  .pin-pad[disabled]{opacity:.45; pointer-events:none}
+  .lock-msg{min-height:18px; margin-top:12px; font-size:12.5px; color:var(--danger); line-height:1.5}
+  .lock-msg.ok{color:var(--mint-ink)}
+  .lock-foot{margin-top:4px; font-size:11px; color:var(--muted); line-height:1.6}
+  .invite{margin-top:14px; text-align:left; border-top:1px dashed var(--line); padding-top:14px}
+  .invite[hidden]{display:none !important}
+  .invite p{font-size:12.5px; color:var(--muted); line-height:1.6; margin-bottom:8px}
+  .invite input{
+    width:100%; font:inherit; font-size:12.5px; padding:11px 12px;
+    border:1px solid var(--line); border-radius:12px; background:var(--paper-2); color:var(--ink);
+  }
+  .invite button{
+    margin-top:8px; width:100%; border:0; border-radius:12px;
+    background:var(--ink); color:var(--paper); font:inherit; font-weight:700; font-size:13px; padding:12px;
+    cursor:pointer;
+  }
+  @keyframes lshake{
+    0%,100%{transform:translateX(0)}
+    20%{transform:translateX(-7px)} 40%{transform:translateX(6px)}
+    60%{transform:translateX(-4px)} 80%{transform:translateX(3px)}
+  }
+  .lock-card.shake{animation:lshake .38s ease}
+
+  /* ---------- 동기화 표시 ---------- */
+  .sync-chip{
+    position:fixed; left:50%; transform:translateX(-50%);
+    bottom:calc(10px + env(safe-area-inset-bottom)); z-index:40;
+    background:var(--danger); color:#FFFDF8; font-size:11.5px; font-weight:600;
+    padding:6px 13px; border-radius:999px; box-shadow:var(--shadow);
+  }
+  .sync-chip[hidden]{display:none !important}
+  .peer-live{
+    margin:10px auto 0; display:inline-flex; gap:7px; align-items:center; justify-content:center;
+    background:var(--peach-soft); color:var(--peach-ink);
+    border-radius:999px; padding:7px 14px; font-size:12.5px; font-weight:600;
+    font-variant-numeric:tabular-nums;
+  }
+  .peer-live[hidden]{display:none !important}
+
+  /* ---------- 잠금·공유 설정 카드 ---------- */
+  .sec-rows{display:grid; gap:8px; margin-top:10px}
+  .sec-rows button{
+    display:flex; justify-content:space-between; align-items:center; gap:10px; width:100%;
+    border:1px solid var(--line); background:var(--paper-2); color:var(--ink);
+    font:inherit; font-size:13.5px; font-weight:600; padding:13px 14px; border-radius:14px;
+    text-align:left; cursor:pointer;
+  }
+  .sec-rows button:active{background:var(--mint-soft)}
+  .sec-rows button .hint{font-size:11.5px; font-weight:500; color:var(--muted)}
+  .sec-note{margin-top:10px; font-size:11.5px; color:var(--muted); line-height:1.65}
+
+  /* ---------- 핀 입력 모달 ---------- */
+  .modal{position:fixed; inset:0; z-index:70; display:grid; place-items:center; padding:20px; background:rgba(43,32,25,.42)}
+  .modal[hidden]{display:none !important}
+  .modal-card{width:100%; max-width:320px; background:var(--paper); border-radius:var(--r-md); border:1px solid var(--line); box-shadow:var(--shadow); padding:20px 18px}
+  .modal-card h3{font-size:15px; font-weight:700; color:var(--ink)}
+  .modal-card p{margin-top:6px; font-size:12.5px; color:var(--muted); line-height:1.6}
+  .modal-card input{
+    width:100%; margin-top:12px; font:inherit; font-size:20px; letter-spacing:.4em; text-align:center;
+    padding:12px; border:1px solid var(--line); border-radius:12px; background:var(--paper-2); color:var(--ink);
+  }
+  .modal-card .row{display:flex; gap:8px; margin-top:14px}
+  .modal-card .row button{flex:1; font:inherit; font-size:13.5px; font-weight:700; padding:12px; border-radius:12px; border:1px solid var(--line); background:var(--paper-2); color:var(--ink); cursor:pointer}
+  .modal-card .row button.primary{background:var(--mint); border-color:var(--mint); color:#FFFDF8}
+
+</style>
+</head>
+<body>
+<div id="lockRoot">
+  <div class="lock" style="width:100%;display:flex;justify-content:center">
+    <div class="lock-card" id="lockCard">
+      <div class="lock-badge" aria-hidden="true">🍼</div>
+      <h1 class="lock-title">꽃봄이<br><em>체크리스트</em></h1>
+      <p class="lock-sub" id="lockSub">둘만 보는 앱이에요.<br>지문이나 PIN으로 열어 주세요.</p>
+
+      <button type="button" class="bio" id="bioBtn" hidden>
+        <span class="bio-ico" aria-hidden="true">☝️</span>
+        <span id="bioTxt">지문으로 열기</span>
+      </button>
+
+      <div class="pin-area">
+        <div class="pin-dots" id="pinDots" aria-hidden="true"></div>
+        <div class="pin-pad" id="pinPad" role="group" aria-label="PIN 입력">
+          <button type="button" data-k="1">1</button>
+          <button type="button" data-k="2">2</button>
+          <button type="button" data-k="3">3</button>
+          <button type="button" data-k="4">4</button>
+          <button type="button" data-k="5">5</button>
+          <button type="button" data-k="6">6</button>
+          <button type="button" data-k="7">7</button>
+          <button type="button" data-k="8">8</button>
+          <button type="button" data-k="9">9</button>
+          <button type="button" data-k="clear" class="ghost">비우기</button>
+          <button type="button" data-k="0">0</button>
+          <button type="button" data-k="del" class="ghost" aria-label="한 자리 지우기">⌫</button>
+        </div>
+      </div>
+
+      <div class="invite" id="inviteBox" hidden>
+        <p>가족에게 받은 <b>초대 링크</b>로 연결해 주세요. 링크를 붙여넣으면 이 기기에 저장돼요.</p>
+        <input id="inviteInput" type="text" autocomplete="off" spellcheck="false" placeholder="초대 링크 또는 코드">
+        <button type="button" id="inviteBtn">연결하기</button>
+      </div>
+
+      <p class="lock-msg" id="lockMsg" role="status" aria-live="polite"></p>
+      <p class="lock-foot" id="lockFoot">PIN은 앱 안 ‘잠금 · 공유’에서 바꿀 수 있어요.</p>
+    </div>
+  </div>
+</div>
+
+<div id="appMount"></div>
+
+<div class="modal" id="pinModal" hidden>
+  <div class="modal-card">
+    <h3 id="pinModalTitle">PIN 바꾸기</h3>
+    <p id="pinModalSub">새 PIN 4~6자리를 입력해 주세요.</p>
+    <input id="pinModalInput" type="password" inputmode="numeric" autocomplete="off" maxlength="6" placeholder="••••">
+    <p class="lock-msg" id="pinModalMsg" role="status"></p>
+    <div class="row">
+      <button type="button" id="pinModalOk" class="primary">확인</button>
+      <button type="button" id="pinModalCancel">취소</button>
+    </div>
+  </div>
+</div>
+
+<div class="sync-chip" id="syncChip" hidden>오프라인 · 다시 연결하는 중</div>
+
+<template id="appTpl">
+<div class="wrap">
+
+  <nav class="tabbar" id="tabbar" role="tablist" aria-label="화면 전환">
+    <button type="button" role="tab" data-tab="check" aria-selected="true" aria-controls="view-check">🍼 출생 후 체크리스트</button>
+    <button type="button" role="tab" data-tab="timer" aria-selected="false" aria-controls="view-timer"><span class="live-pip" aria-hidden="true"></span>⏱️ 진통 타이머</button>
+  </nav>
+
+  <div class="view" id="view-check">
+
+  <header class="cover">
+    <svg class="bottle" viewBox="0 0 48 64" aria-hidden="true">
+      <rect x="17" y="3" width="14" height="7" rx="3.2" fill="var(--peach)"/>
+      <rect x="19.5" y="10" width="9" height="5" rx="2" fill="var(--peach)"/>
+      <path d="M14 17h20a5 5 0 0 1 5 5v33a6 6 0 0 1-6 6H15a6 6 0 0 1-6-6V22a5 5 0 0 1 5-5z" fill="var(--paper)" stroke="var(--mint)" stroke-width="2.4"/>
+      <path d="M9.6 29h28.8v26a6 6 0 0 1-6 6H15.6a6 6 0 0 1-6-6z" fill="var(--sun-soft)"/>
+      <path d="M9.6 29h28.8" stroke="var(--mint)" stroke-width="2.4"/>
+    </svg>
+    <div class="cover-grid">
+      <div class="cover-main">
+        <p class="eyebrow"><span class="pill">첫째 아들</span><span class="dotsep">·</span><span id="babyNameText">꽃봄이</span></p>
+        <h1>출생 후<br>체크리스트</h1>
+        <p class="lede">행정·혜택·증여·회사 지원까지.<br>포항여성아이병원 → 우리 집</p>
+        <div class="prog">
+          <div class="prog-head">
+            <span class="big"><b id="doneN">0</b> / <span id="totalN">41</span> 완료</span>
+            <span class="pct" id="pctN">0%</span>
+          </div>
+          <div class="bar" role="progressbar" aria-label="체크리스트 진행률" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="bar"><i id="barFill"></i></div>
+          <div class="steps" id="stepDots">
+            <button type="button" class="dot" data-goto="1" aria-label="1단계 보기">1</button>
+            <button type="button" class="dot" data-goto="2" aria-label="2단계 보기">2</button>
+            <button type="button" class="dot" data-goto="3" aria-label="3단계 보기">3</button>
+            <button type="button" class="dot" data-goto="4" aria-label="4단계 보기">4</button>
+            <button type="button" class="dot" data-goto="5" aria-label="5단계 보기">5</button>
+            <button type="button" class="dot" data-goto="6" aria-label="6단계 보기">6</button>
+            <button type="button" class="dot" data-goto="7" aria-label="7단계 보기">7</button>
+            <button type="button" class="dot" data-goto="8" aria-label="8단계 보기">8</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="dday">
+        <div class="dday-top">
+          <div class="date-field">
+            <label for="birthDate">출생일</label>
+            <div class="date-line">
+              <input type="date" id="birthDate" max="2027-12-31" aria-describedby="baseInfo">
+              <button type="button" class="clear" id="clearBirth" aria-label="출생일 지우기" hidden>&times;</button>
+            </div>
+          </div>
+          <div class="dday-num">
+            <span class="big" id="ddayBig">D-7</span>
+            <span class="cap" id="ddayCap">출산 예정일까지</span>
+          </div>
+        </div>
+        <p class="base" id="baseInfo">출산 예정일 2026년 12월 14일 기준이에요. 실제 출생일을 넣으면 다시 계산해요.</p>
+        <div class="name-row">
+          <label for="babyNameInput">아기 이름</label>
+          <input id="babyNameInput" type="text" maxlength="12" placeholder="꽃봄이" autocomplete="off" enterkeyhint="done">
+        </div>
+        <div class="ms-row">
+          <div class="ms" data-ms="7">
+            <span class="ms-l">7일</span>
+            <span class="ms-d" id="ms7">D-14</span>
+            <span class="ms-c">피부양자</span>
+          </div>
+          <div class="ms" data-ms="30">
+            <span class="ms-l">30일</span>
+            <span class="ms-d" id="ms30">D-37</span>
+            <span class="ms-c">축하박스</span>
+          </div>
+          <div class="ms" data-ms="60">
+            <span class="ms-l">60일</span>
+            <span class="ms-d" id="ms60">D-67</span>
+            <span class="ms-c">부모급여·바우처</span>
+          </div>
+          <div class="ms" data-ms="90">
+            <span class="ms-l">90일</span>
+            <span class="ms-d" id="ms90">D-97</span>
+            <span class="ms-c">출생축하금</span>
+          </div>
+          <div class="ms" data-ms="3m">
+            <span class="ms-l">3개월</span>
+            <span class="ms-d" id="ms3m">D-104</span>
+            <span class="ms-c">증여세 신고</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="card brief-card" aria-labelledby="briefTitle">
+    <span class="tape" aria-hidden="true"></span>
+    <h2 id="briefTitle"><span class="em" aria-hidden="true">🍼</span> 30초 요약</h2>
+    <ol class="brief">
+      <li><span class="num">1</span><span>출생신고 한 번 + <b>행복출산 통합신청서</b> 한 장으로 첫만남이용권 200만·부모급여·아동수당·전기료 감면·포항 출생축하금이 한 번에 접수돼요.</span></li>
+      <li><span class="num">2</span><span>원스톱으로 <b>안 되는 4가지</b> — ① 건강보험 피부양자(7일 내 확인) ② 포항 출산축하박스(30일 내 방문) ③ 산모·신생아 건강관리 바우처(출산 후 60일) ④ 포스코 사내 출산장려금(별도 신청).</span></li>
+      <li><span class="num">3</span><span>기한이 돈인 항목 — 부모급여·아동수당 <b>60일</b>, 축하박스 <b>30일</b>, 출생축하금 <b>90일</b>, 바우처 <b>60일(91일째 소멸)</b>, 증여세 신고 <b>3개월</b>.</span></li>
+    </ol>
+    <div class="chips" aria-label="놓치면 손해 기한 TOP">
+      <span class="chip-badge"><b>7일</b> 피부양자</span>
+      <span class="chip-badge"><b>30일</b> 축하박스</span>
+      <span class="chip-badge"><b>60일</b> 부모급여·아동수당</span>
+      <span class="chip-badge"><b>60일</b> 산후도우미 바우처</span>
+      <span class="chip-badge"><b>90일</b> 출생축하금</span>
+      <span class="chip-badge"><b>3개월</b> 증여세 신고</span>
+    </div>
+    <p class="brief-foot">체크한 내용과 출생일은 배우자와 실시간으로 함께 저장돼요. 아래 <a href="#dueTitle">기한 TOP</a>에서 놓쳤을 때 손해까지 볼 수 있어요.</p>
+  </section>
+
+  <div class="filters-wrap">
+    <div class="filters" id="filters" role="group" aria-label="체크리스트 필터">
+      <button type="button" class="chip" data-filter="all" aria-pressed="true">전체</button>
+      <button type="button" class="chip" data-filter="left" aria-pressed="false">남은 항목 <b id="leftN">41</b></button>
+      <button type="button" class="chip" data-filter="due" aria-pressed="false">기한주의 <b>12</b></button>
+      <button type="button" class="chip" data-filter="s1" aria-pressed="false">1단계</button>
+      <button type="button" class="chip" data-filter="s2" aria-pressed="false">2단계</button>
+      <button type="button" class="chip" data-filter="s3" aria-pressed="false">3단계</button>
+      <button type="button" class="chip" data-filter="s4" aria-pressed="false">4단계</button>
+      <button type="button" class="chip" data-filter="s5" aria-pressed="false">5단계</button>
+      <button type="button" class="chip" data-filter="s6" aria-pressed="false">6단계</button>
+      <button type="button" class="chip" data-filter="s7" aria-pressed="false">7단계</button>
+      <button type="button" class="chip" data-filter="s8" aria-pressed="false">8단계</button>
+    </div>
+  </div>
+
+  <div class="all-done" id="allDone" hidden>
+    <span class="e" aria-hidden="true">🌱</span>
+    <span><b>전부 챙겼어요</b><span class="s">꽃봄이의 첫 90일, 빠뜨린 게 없어요.</span></span>
+  </div>
+
+  <!-- 1 -->
+  <section class="stage" data-stage="1" aria-labelledby="s1t">
+    <div class="stage-h">
+      <span class="step" aria-hidden="true">1</span>
+      <div class="stage-t">
+        <h2 id="s1t">출생 직후 ~ 퇴원 전</h2>
+        <p class="sub">D-Day ~ D+3 · 병원에서 한 번에</p>
+      </div>
+      <span class="count">0/7</span>
+    </div>
+    <div class="items">
+      <label class="item">
+        <input class="chk" type="checkbox" data-key="chk_1_1">
+        <span class="box" aria-hidden="true"></span>
+        <span class="body">
+          <span class="t">출생증명서 원본 발급</span>
+          <span class="n">여유분 2~3부 — 출생신고용 · 회사 제출용 · 보험용</span>
+        </span>
+      </label>
+      <label class="item">
+        <input class="chk" type="checkbox" data-key="chk_1_2">
+        <span class="box" aria-hidden="true"></span>
+        <span class="body">
+          <span class="t">온라인 출생신고 참여병원 여부 확인</span>
+          <span class="n">원무과에 문의 — 참여병원이면 <a href="https://efamily.scourt.go.kr" target="_blank" rel="noopener">전자가족관계등록시스템</a>에서 신고할 수 있어요.</span>
+        </span>
+      </label>
+      <label class="item">
+        <input class="chk" type="checkbox" data-key="chk_1_3">
+        <span class="box" aria-hidden="true"></span>
+        <span class="body">
+          <span class="t">산모 퇴원 서류·진료비 영수증 + 세부내역서 챙기기</span>
+          <span class="n">실손보험 청구, 연말정산 의료비, 산후조리원 세액공제용</span>
+        </span>
+      </label>
+      <label class="item">
+        <input class="chk" type="checkbox" data-key="chk_1_4">
+        <span class="box" aria-hidden="true"></span>
+        <span class="body">
+          <span class="t">신생아 선천성대사이상 검사·청각선별검사 시행·결과 확인</span>
+          <span class="n">재검 안내를 받으면 기한부터 확인</span>
+        </span>
+      </label>
+      <label class="item">
+        <input class="chk" type="checkbox" data-key="chk_1_5">
+        <span class="box" aria-hidden="true"></span>
+        <span class="body">
+          <span class="t">B형간염 1차 접종 기록 확인 · BCG(결핵) 접종 일정 확인</span>
+          <span class="n">BCG는 생후 1개월 이내 / B형간염 2차는 1개월</span>
+        </span>
+      </label>
+      <label class="item">
+        <input class="chk" type="checkbox" data-key="chk_1_6">
+        <span class="box" aria-hidden="true"></span>
+        <span class="body">
+          <span class="t">아기 이름·한자·본관·등록기준지 최종 확인</span>
+          <span class="n">등록기준지: 대구 동구</span>
+        </span>
+      </label>
+      <label class="item">
+        <input class="chk" type="checkbox" data-key="chk_1_7">
+        <span class="box" aria-hidden="true"></span>
+        <span class="body">
+          <span class="t">미리 준비 — 보호자 명의 통장 사본 · 한전 고객번호 · 국민행복카드 · 신분증</span>
+          <span class="n">행복출산 통합신청 때 바로 쓰는 서류예요.</span>
+        </span>
+      </label>
+    </div>
+    <p class="stage-note"><b>팁</b> 퇴원 전 원무과에서 “출생증명서 몇 부, 예방접종 기록(아기수첩)”을 한 번에 챙기면 두 번 가지 않아도 돼요.</p>
+  </section>
+
+  <!-- 2 -->
+  <section class="stage" data-stage="2" aria-labelledby="s2t">
+    <div class="stage-h">
+      <span class="step" aria-hidden="true">2</span>
+      <div class="stage-t">
+        <h2 id="s2t">출생 후 7일 이내</h2>
+        <p class="sub">최우선 · 아기 진료비가 걸려 있어요</p>
+      </div>
+      <span class="count">0/3</span>
+    </div>
+    <div class="items">
+      <label class="item" data-due="1">
+        <input class="chk" type="checkbox" data-key="chk_2_1">
+        <span class="box" aria-hidden="true"></span>
+        <span class="body">
+          <span class="t">건강보험 피부양자 등록 확인</span>
+          <span class="n"><b>The건강보험</b> 앱 → 자격조회에서 아기 이름이 보이는지 확인 (자격은 출생일 취득)</span>
+        </span>
+        <span class="due">7일</span>
+      </label>
+      <label class="item" data-due="1">
+        <input class="chk" type="checkbox" data-key="chk_2_2">
+        <span class="box" aria-hidden="true"></span>
+        <span class="body">
+          <span class="t">안 보이면 공단 또는 회사 인사·총무로 피부양자 자격취득 신고</span>
+          <span class="n"><a href="tel:15771000">공단 1577-1000</a> · 출생일로 소급 신고돼요.</span>
+        </span>
+        <span class="due">7일</span>
+      </label>
+      <label class="item">
+        <input class="chk" type="checkbox" data-key="chk_2_3">
+        <span class="box" aria-hidden="true"></span>
+        <span class="body">
+          <span class="t">첫만남이용권 지급 확인</span>
+          <span class="n">지급 결정 다음 날부터 국민행복카드 포인트로 사용</span>
+        </span>
+      </label>
+    </div>
+    <p class="stage-note warn"><b>주의</b> 미등록 상태면 아기 외래·입원 진료비를 전액 본인 부담해요. 출생신고 전이라도 확인할 수 있어요.</p>
+  </section>
+
+  <!-- 3 -->
+  <section class="stage" data-stage="3" aria-labelledby="s3t">
+    <div class="stage-h">
+      <span class="step" aria-hidden="true">3</span>
+      <div class="stage-t">
+        <h2 id="s3t">출생 직후 ~ 12월 안</h2>
+        <p class="sub">소급되지 않는 항목이 있어요</p>
+      </div>
+      <span class="count">0/8</span>
+    </div>
+    <div class="items">
+      <label class="item" data-due="1">
+        <input class="chk" type="checkbox" data-key="chk_3_1">
+        <span class="box" aria-hidden="true"></span>
+        <span class="body">
+          <span class="t">출생신고</span>
+          <span class="n">출생 후 1개월 이내 법정 기한 · 방문 <a href="tel:0542407870">장량동 행정복지센터 054-240-7870</a> / 온라인 <a href="https://efamily.scourt.go.kr" target="_blank" rel="noopener">efamily.scourt.go.kr</a> (참여병원 출산 시)</span>
+        </span>
+        <span class="due">1개월</span>
+      </label>
+      <label class="item">
+        <input class="chk" type="checkbox" data-key="chk_3_2">
+        <span class="box" aria-hidden="true"></span>
+        <span class="body">
+          <span class="t">같은 자리에서 행복출산 통합신청서 제출</span>
+          <span class="n"><a href="https://www.gov.kr/portal/onestopSvc/happyBirth" target="_blank" rel="noopener">정부24 원스톱 서비스</a> — 아래 5가지를 한 번에 접수해요.</span>
+        </span>
+      </label>
+      <label class="item sub">
+        <input class="chk" type="checkbox" data-key="chk_3_2_1">
+        <span class="box" aria-hidden="true"></span>
+        <span class="body">
+          <span class="t">첫만남이용권 200만 원</span>
+          <span class="n">출생일부터 2년 내 사용, 남으면 소멸</span>
+        </span>
+      </label>
+      <label class="item sub" data-due="1">
+        <input class="chk" type="checkbox" data-key="chk_3_2_2">
+        <span class="box" aria-hidden="true"></span>
+        <span class="body">
+          <span class="t">부모급여 0세 월 100만 원</span>
+          <span class="n">60일 내 신청 시 출생월부터 소급</span>
+        </span>
+        <span class="due">60일</span>
+      </label>
+      <label class="item sub" data-due="1">
+        <input class="chk" type="checkbox" data-key="chk_3_2_3">
+        <span class="box" aria-hidden="true"></span>
+        <span class="body">
+          <span class="t">아동수당 월 10만 5천 원</span>
+          <span class="n">포항 = 비수도권 단가 · 매월 25일 지급</span>
+        </span>
+        <span class="due">60일</span>
+      </label>
+      <label class="item sub" data-due="1">
+        <input class="chk" type="checkbox" data-key="chk_3_2_4">
+        <span class="box" aria-hidden="true"></span>
+        <span class="body">
+          <span class="t">포항시 출생축하금 50만 원 + 첫돌 축하금 50만 원</span>
+          <span class="n">신청일 익월 20일 입금 · 첫돌 축하금은 출생신고일 90일 내</span>
+        </span>
+        <span class="due">90일</span>
+      </label>
+      <label class="item sub" data-due="1">
+        <input class="chk" type="checkbox" data-key="chk_3_2_5">
+        <span class="box" aria-hidden="true"></span>
+        <span class="body">
+          <span class="t">출산가구 전기료 30% 경감</span>
+          <span class="n">월 1만 6천 원 한도 · 3년, 소급이 없으니 12월 안에 신청</span>
+        </span>
+        <span class="due">12월 안</span>
+      </label>
+      <label class="item">
+        <input class="chk" type="checkbox" data-key="chk_3_3">
+        <span class="box" aria-hidden="true"></span>
+        <span class="body">
+          <span class="t">접수 후 신청 서비스 목록을 사진으로 남겨 두기</span>
+          <span class="n">나중에 누락 확인용</span>
+        </span>
+      </label>
+    </div>
+    <div class="prep"><span class="k">준비물</span>출생증명서 · 신분증 · 보호자 명의 통장 사본 · 한전 고객번호 · 국민행복카드</div>
+  </section>
+
+  <!-- 4 -->
+  <section class="stage" data-stage="4" aria-labelledby="s4t">
+    <div class="stage-h">
+      <span class="step" aria-hidden="true">4</span>
+      <div class="stage-t">
+        <h2 id="s4t">출생신고 후 30일 이내</h2>
+        <p class="sub">방문 필수 · 기한 엄수</p>
+      </div>
+      <span class="count">0/2</span>
+    </div>
+    <div class="items">
+      <label class="item" data-due="1">
+        <input class="chk" type="checkbox" data-key="chk_4_1">
+        <span class="box" aria-hidden="true"></span>
+        <span class="body">
+          <span class="t">포항시 출산축하박스(약 15만 원 상당) 수령</span>
+          <span class="n">방문 <b>포항시 북구보건소 모자건강팀</b> 흥해읍 한동로 1 (2025년 3월 이전, 구 장성동 청사 아님) <a href="tel:0542704251">054-270-4251</a><br>지참: 신분증 + 출생아가 등재된 주민등록등본(초본 불가) · 육아용품은 택배로 약 15일</span>
+        </span>
+        <span class="due">30일</span>
+      </label>
+      <label class="item" data-due="1">
+        <input class="chk" type="checkbox" data-key="chk_4_2">
+        <span class="box" aria-hidden="true"></span>
+        <span class="body">
+          <span class="t">유축기 무료 대여 신청</span>
+          <span class="n">같은 창구 — 신청서·등본·신분증</span>
+        </span>
+        <span class="due">30일</span>
+      </label>
+    </div>
+    <p class="stage-note warn"><b>주의</b> 등본은 출생아가 등재된 것이어야 하고 초본은 안 돼요. 방문 전에 한 번 더 확인하세요.</p>
+  </section>
+
+  <!-- 5 -->
+  <section class="stage" data-stage="5" aria-labelledby="s5t">
+    <div class="stage-h">
+      <span class="step" aria-hidden="true">5</span>
+      <div class="stage-t">
+        <h2 id="s5t">출생 후 60일 이내</h2>
+        <p class="sub">놓치면 손해</p>
+      </div>
+      <span class="count">0/3</span>
+    </div>
+    <div class="items">
+      <label class="item" data-due="1">
+        <input class="chk" type="checkbox" data-key="chk_5_1">
+        <span class="box" aria-hidden="true"></span>
+        <span class="body">
+          <span class="t">산모·신생아 건강관리(산후도우미) 바우처 신청</span>
+          <span class="n">보건소 또는 <a href="https://www.bokjiro.go.kr" target="_blank" rel="noopener">복지로</a><br>단태아 첫째 10일 표준형: 서비스가 146만 4천 원 → 본인부담 46만 2천~70만 원 → 경북도 90% 환급 후 <b>실부담 약 4만 6천~7만 원</b><br>바우처는 출산일부터 91일째 소멸 — 12월 출산이면 1월 안에 신청·이용 완료</span>
+        </span>
+        <span class="due">60일</span>
+      </label>
+      <label class="item">
+        <input class="chk" type="checkbox" data-key="chk_5_2">
+        <span class="box" aria-hidden="true"></span>
+        <span class="body">
+          <span class="t">서비스 종료 후 30일 내 경북도 본인부담금 90% 환급 청구</span>
+          <span class="n">영수증·등본·통장사본 · 북구보건소 <a href="tel:0542704255">054-270-4255</a></span>
+        </span>
+      </label>
+      <label class="item" data-due="1">
+        <input class="chk" type="checkbox" data-key="chk_5_3">
+        <span class="box" aria-hidden="true"></span>
+        <span class="body">
+          <span class="t">부모급여·아동수당 60일 기한 최종 확인</span>
+          <span class="n">넘기면 첫 달분(0세 100만 원) 소급 불가</span>
+        </span>
+        <span class="due">60일</span>
+      </label>
+    </div>
+    <p class="stage-note"><b>팁</b> 바우처는 신청만 하고 안 쓰면 그대로 사라져요. 출산 직후 보건소에 전화해 1월 안에 서비스까지 끝내는 일정으로 잡아 두세요.</p>
+  </section>
+
+  <!-- 6 -->
+  <section class="stage" data-stage="6" aria-labelledby="s6t">
+    <div class="stage-h">
+      <span class="step" aria-hidden="true">6</span>
+      <div class="stage-t">
+        <h2 id="s6t">회사(포스코) 지원 &amp; 연말정산</h2>
+        <p class="sub">사내 복지포털 · 인사팀</p>
+      </div>
+      <span class="count">0/5</span>
+    </div>
+    <div class="items">
+      <label class="item">
+        <input class="chk" type="checkbox" data-key="chk_6_1">
+        <span class="box" aria-hidden="true"></span>
+        <span class="body">
+          <span class="t">배우자 출산휴가 20일 신청·일정 조율</span>
+          <span class="n">출생 후 120일 내, 3회까지 분할 가능<br>포스코는 통상임금 100% 유급 → 고용24 배우자출산휴가급여 신청 대상 아님(이중 신청 주의)</span>
+        </span>
+      </label>
+      <label class="item">
+        <input class="chk" type="checkbox" data-key="chk_6_2">
+        <span class="box" aria-hidden="true"></span>
+        <span class="body">
+          <span class="t">포스코 사내 출산장려금 200만 원 + 아기 첫만남 선물 상품권 50만 원</span>
+          <span class="n">사내 복지포털/인사팀에 출생증명서 첨부 신청<br>회사 출산지원금은 출생 후 2년 내 2회까지 전액 비과세</span>
+        </span>
+      </label>
+      <label class="item">
+        <input class="chk" type="checkbox" data-key="chk_6_3">
+        <span class="box" aria-hidden="true"></span>
+        <span class="body">
+          <span class="t">보육수당 비과세 월 20만 원(자녀 1명당) 신청 상태 확인</span>
+        </span>
+      </label>
+      <label class="item">
+        <input class="chk" type="checkbox" data-key="chk_6_4">
+        <span class="box" aria-hidden="true"></span>
+        <span class="body">
+          <span class="t">육아휴직 계획</span>
+          <span class="n">사규 최대 2년 · 부모함께육아휴직(6+6) 각 첫 6개월 상한 250→450만 원<br>회사엔 휴직 신청, 급여는 <a href="https://www.work24.go.kr" target="_blank" rel="noopener">고용24</a></span>
+        </span>
+      </label>
+      <label class="item">
+        <input class="chk" type="checkbox" data-key="chk_6_5">
+        <span class="box" aria-hidden="true"></span>
+        <span class="body">
+          <span class="t">2026년 귀속 연말정산(2027년 1~2월) 반영</span>
+          <span class="n">부양가족 기본공제 150만 원 + 출산·입양 세액공제 30만 원(첫째) + 산후조리원·의료비 세액공제<br>회사에 출생 사실과 출생증명서를 제출해야 반영돼요.</span>
+        </span>
+      </label>
+    </div>
+    <p class="stage-note warn"><b>주의</b> 대기업 유급 휴가라 고용24 배우자출산휴가급여를 따로 신청하면 이중 신청이 돼요.</p>
+  </section>
+
+  <!-- 7 -->
+  <section class="stage" data-stage="7" aria-labelledby="s7t">
+    <div class="stage-h">
+      <span class="step" aria-hidden="true">7</span>
+      <div class="stage-t">
+        <h2 id="s7t">꽃봄이 유기정기금 증여</h2>
+        <p class="sub">확정 계획 · 총 2,000만 원</p>
+      </div>
+      <span class="count">0/4</span>
+    </div>
+    <div class="items">
+      <label class="item">
+        <input class="chk" type="checkbox" data-key="chk_7_1">
+        <span class="box" aria-hidden="true"></span>
+        <span class="body">
+          <span class="t">출생신고 완료 후 꽃봄이 명의 은행·증권 계좌 개설</span>
+          <span class="n">아기 통장·도장</span>
+        </span>
+      </label>
+      <label class="item">
+        <input class="chk" type="checkbox" data-key="chk_7_2">
+        <span class="box" aria-hidden="true"></span>
+        <span class="body">
+          <span class="t">월 18만 5천 원 × 10년(총 2,000만 원, 연 200만 원) 자동이체 설정</span>
+        </span>
+      </label>
+      <label class="item" data-due="1">
+        <input class="chk" type="checkbox" data-key="chk_7_3">
+        <span class="box" aria-hidden="true"></span>
+        <span class="body">
+          <span class="t">증여세 신고</span>
+          <span class="n">첫 18만 5천 원 이체일이 속한 달의 말일부터 <b>3개월 이내</b> <a href="https://hometax.go.kr" target="_blank" rel="noopener">홈택스</a>에서 유기정기금 증여세 신고<br>준비: 증여계약서(부모가 법정대리인으로 날인) · 가족관계증명서 · 이체확인증</span>
+        </span>
+        <span class="due">3개월</span>
+      </label>
+      <label class="item">
+        <input class="chk" type="checkbox" data-key="chk_7_4">
+        <span class="box" aria-hidden="true"></span>
+        <span class="body">
+          <span class="t">신고 후 접수증 보관, 다음 연도 이체 내역 증빙 유지</span>
+        </span>
+      </label>
+    </div>
+    <p class="stage-note"><b>팁</b> 첫 이체일을 달력에 표시해 두면 신고 기한을 놓치지 않아요. 3개월은 그달 말일부터 세요.</p>
+  </section>
+
+  <!-- 8 -->
+  <section class="stage" data-stage="8" aria-labelledby="s8t">
+    <div class="stage-h">
+      <span class="step" aria-hidden="true">8</span>
+      <div class="stage-t">
+        <h2 id="s8t">함께 챙길 것</h2>
+        <p class="sub">보험 · 기록 · 2027년 준비</p>
+      </div>
+      <span class="count">0/9</span>
+    </div>
+    <div class="items">
+      <label class="item">
+        <input class="chk" type="checkbox" data-key="chk_8_1">
+        <span class="box" aria-hidden="true"></span>
+        <span class="body">
+          <span class="t">태아보험 → 어린이보험 전환</span>
+          <span class="n">출생 후 등본·출생증명서 제출, 보장 개시일 확인</span>
+        </span>
+      </label>
+      <label class="item">
+        <input class="chk" type="checkbox" data-key="chk_8_2">
+        <span class="box" aria-hidden="true"></span>
+        <span class="body">
+          <span class="t">초음파 사진 감열지 스캔·촬영 백업</span>
+          <span class="n">변색 전에 · 점착앨범은 비닐만 걷고 촬영부터</span>
+        </span>
+      </label>
+      <label class="item">
+        <input class="chk" type="checkbox" data-key="chk_8_3">
+        <span class="box" aria-hidden="true"></span>
+        <span class="body">
+          <span class="t">노션 👶 꽃봄이 육아 일지에 아내 이메일 초대</span>
+        </span>
+      </label>
+      <label class="item">
+        <input class="chk" type="checkbox" data-key="chk_8_4">
+        <span class="box" aria-hidden="true"></span>
+        <span class="body">
+          <span class="t">아기수첩(예방접종 기록) 수령·보관, 산모수첩·진료기록 정리</span>
+        </span>
+      </label>
+      <label class="item">
+        <input class="chk" type="checkbox" data-key="chk_8_5">
+        <span class="box" aria-hidden="true"></span>
+        <span class="body">
+          <span class="t">가족 백일해(Tdap) 접종</span>
+          <span class="n">아빠·조부모, 출산 2주 전까지 권장 (본인부담 5~8만 원)</span>
+        </span>
+      </label>
+      <label class="item">
+        <input class="chk" type="checkbox" data-key="chk_8_6">
+        <span class="box" aria-hidden="true"></span>
+        <span class="body">
+          <span class="t">어린이집 입소 대기 신청 (아이사랑, 0세반)</span>
+          <span class="n">다닐 곳이 정해지면 미리</span>
+        </span>
+      </label>
+      <label class="item">
+        <input class="chk" type="checkbox" data-key="chk_8_7">
+        <span class="box" aria-hidden="true"></span>
+        <span class="body">
+          <span class="t">육아용품 무상 대여 확인 (카시트·유모차 등)</span>
+          <span class="n">포항 여성문화관 <a href="tel:0542705766">054-270-5766</a></span>
+        </span>
+      </label>
+      <label class="item">
+        <input class="chk" type="checkbox" data-key="chk_8_8">
+        <span class="box" aria-hidden="true"></span>
+        <span class="body">
+          <span class="t">2027년 3~4월 임산부 친환경농산물 꾸러미 공고 확인</span>
+          <span class="n">2026년 접수는 종료, 2027년 대상</span>
+        </span>
+      </label>
+      <label class="item">
+        <input class="chk" type="checkbox" data-key="chk_8_9">
+        <span class="box" aria-hidden="true"></span>
+        <span class="body">
+          <span class="t">2027년 1월 부모급여·아동수당 금액 변경 확인</span>
+        </span>
+      </label>
+    </div>
+    <p class="stage-note"><b>팁</b> 감열지 초음파는 시간이 지나면 하얗게 변해요. 지금 있는 것부터 휴대폰으로 찍어 백업하세요.</p>
+  </section>
+
+  <div id="emptyState" class="empty" hidden>
+    <span class="e" aria-hidden="true">🌼</span>
+    이 필터에 남은 항목이 없어요.
+  </div>
+
+  <!-- deadline table -->
+  <section class="extra" aria-labelledby="dueTitle">
+    <div class="card">
+      <h2 id="dueTitle"><span class="em" aria-hidden="true">⏳</span> 놓치면 손해 — 기한 순 TOP</h2>
+      <div class="due-list">
+        <div class="due-row">
+          <span class="b">7일</span>
+          <div><span class="t">건강보험 피부양자</span><span class="l">7일 내 확인 · 아기 진료비 전액 본인 부담</span></div>
+        </div>
+        <div class="due-row">
+          <span class="b">30일</span>
+          <div><span class="t">포항 출산축하박스</span><span class="l">30일 내 방문 · 15만 원 상당 상품</span></div>
+        </div>
+        <div class="due-row">
+          <span class="b">60일</span>
+          <div><span class="t">부모급여·아동수당</span><span class="l">60일 · 첫 달 100만 원+ 소급 불가</span></div>
+        </div>
+        <div class="due-row">
+          <span class="b">60일</span>
+          <div><span class="t">산모·신생아 건강관리 바우처</span><span class="l">60일 신청 / 91일 소멸 · 지원 100만 원+</span></div>
+        </div>
+        <div class="due-row">
+          <span class="b">90일</span>
+          <div><span class="t">포항 출생축하금</span><span class="l">90일 · 100만 원(50+50)</span></div>
+        </div>
+        <div class="due-row">
+          <span class="b now">소급없음</span>
+          <div><span class="t">출산가구 전기료 감면</span><span class="l">12월 안 신청 · 늦은 개월 × 1.6만 원</span></div>
+        </div>
+        <div class="due-row">
+          <span class="b">3개월</span>
+          <div><span class="t">유기정기금 증여세 신고</span><span class="l">3개월 · 무신고 가산세</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- confirm list -->
+  <section class="extra" aria-labelledby="askTitle">
+    <div class="card">
+      <h2 id="askTitle"><span class="em" aria-hidden="true">☎️</span> 확인이 더 필요한 6가지</h2>
+      <div class="check-list">
+        <div class="check-row">
+          <span class="qn">1</span>
+          <div><span class="ask">포항 첫돌축하금 지급 방식 (자동/별도 신청)</span><span class="to">여성가족과 저출생대책팀 <a href="tel:0542703734">054-270-3734</a></span></div>
+        </div>
+        <div class="check-row">
+          <span class="qn">2</span>
+          <div><span class="ask">포스코 최신 출산장려금·배우자 출산휴가 금액·일수</span><span class="to">사내 복지포털 / 인사팀</span></div>
+        </div>
+        <div class="check-row">
+          <span class="qn">3</span>
+          <div><span class="ask">온라인 출생신고 참여병원 여부</span><span class="to">포항여성아이병원 원무과 <a href="tel:0542555000">054-255-5000</a></span></div>
+        </div>
+        <div class="check-row">
+          <span class="qn">4</span>
+          <div><span class="ask">아파트 전기요금 계약 형태 (개별/관리비 포함)</span><span class="to">관리사무소</span></div>
+        </div>
+        <div class="check-row">
+          <span class="qn">5</span>
+          <div><span class="ask">2027년 부모급여·아동수당 금액</span><span class="to">2027년 1월 재확인</span></div>
+        </div>
+        <div class="check-row">
+          <span class="qn">6</span>
+          <div><span class="ask">임산부·배우자 백일해 무료접종 지원 여부</span><span class="to">북구보건소 <a href="tel:0542704255">054-270-4255</a></span></div>
+        </div>
+      </div>
+      <div class="site-links" aria-label="자주 쓰는 사이트">
+        <a href="https://www.gov.kr/portal/onestopSvc/happyBirth" target="_blank" rel="noopener">정부24 행복출산</a>
+        <a href="https://efamily.scourt.go.kr" target="_blank" rel="noopener">전자가족관계등록</a>
+        <a href="https://www.bokjiro.go.kr" target="_blank" rel="noopener">복지로</a>
+        <a href="https://hometax.go.kr" target="_blank" rel="noopener">홈택스</a>
+        <a href="https://www.work24.go.kr" target="_blank" rel="noopener">고용24</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- contacts -->
+  <section class="extra" aria-labelledby="telTitle">
+    <div class="card">
+      <h2 id="telTitle"><span class="em" aria-hidden="true">📞</span> 주요 연락처</h2>
+      <div class="tel-list">
+        <div class="tel-row">
+          <span class="nm">장량동 행정복지센터<span>출생신고 · 행복출산</span></span>
+          <a href="tel:0542407870"><span class="ico" aria-hidden="true">☎</span>054-240-7870</a>
+        </div>
+        <div class="tel-row">
+          <span class="nm">북구보건소 모자건강팀<span>축하박스 · 바우처 · 유축기</span></span>
+          <a href="tel:0542704251"><span class="ico" aria-hidden="true">☎</span>054-270-4251</a>
+        </div>
+        <div class="tel-row">
+          <span class="nm">북구보건소<span>경북도 90% 환급</span></span>
+          <a href="tel:0542704255"><span class="ico" aria-hidden="true">☎</span>054-270-4255</a>
+        </div>
+        <div class="tel-row">
+          <span class="nm">포항시 여성가족과 저출생대책팀<span>첫돌축하금 문의</span></span>
+          <a href="tel:0542703734"><span class="ico" aria-hidden="true">☎</span>054-270-3734</a>
+        </div>
+        <div class="tel-row">
+          <span class="nm">국민건강보험공단<span>피부양자 자격취득</span></span>
+          <a href="tel:15771000"><span class="ico" aria-hidden="true">☎</span>1577-1000</a>
+        </div>
+        <div class="tel-row">
+          <span class="nm">포항여성아이병원 원무과 / 야간<span>분만실 054-255-5000 · 야간 054-230-3030</span></span>
+          <a href="tel:0542555000"><span class="ico" aria-hidden="true">☎</span>054-255-5000</a>
+        </div>
+        <div class="tel-row">
+          <span class="nm">포항여성아이병원 야간<span>야간·공휴일</span></span>
+          <a href="tel:0542303030"><span class="ico" aria-hidden="true">☎</span>054-230-3030</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card sec-card" aria-labelledby="secT">
+    <h2 id="secT"><span class="em" aria-hidden="true">🔒</span> 잠금 · 공유</h2>
+    <div class="sec-rows">
+      <button type="button" id="btnBio"><b>이 기기에 지문 등록</b><span class="hint">다음부터 지문으로 열기</span></button>
+      <button type="button" id="btnPin"><b>PIN 바꾸기</b><span class="hint">4~6자리</span></button>
+      <button type="button" id="btnInvite"><b>초대 링크 복사</b><span class="hint">배우자 폰으로 보내기</span></button>
+      <button type="button" id="btnLock"><b>지금 잠그기</b><span class="hint">화면 가리기</span></button>
+    </div>
+    <p class="sec-note" id="secNote">체크·출생일·진통 기록은 두 사람 폰에 실시간으로 함께 저장돼요. 잠금을 풀어야만 내용이 보여요.</p>
+  </section>
+
+  <footer>
+    <p>금액·기한은 2026년 11~12월 공식 자료(정부24 · 복지로 · 보건복지부 · 포항시 · 경상북도) 기준이에요.</p>
+    <p>체크와 출생일은 배우자와 함께 저장되어 다시 열어도 그대로 남아요. <span class="heart" aria-hidden="true">♥</span> 꽃봄이의 첫 90일을 하나씩.</p>
+  </footer>
+
+  </div><!-- /view-check -->
+
+  <div class="view" id="view-timer" hidden>
+
+    <section class="t-hero" id="tHero" aria-labelledby="tHeroTitle">
+      <p class="t-eyebrow"><span class="live-dot" aria-hidden="true"></span><span id="tHeroTitle">진통 스톱워치</span></p>
+      <button type="button" class="stop" id="stopBtn" aria-label="진통 시작">
+        <span class="stop-state" id="stopState">대기 중</span>
+        <span class="stop-time" id="stopTime">00:00</span>
+        <span class="stop-action" id="stopAction">진통 시작</span>
+      </button>
+      <p class="stop-hint" id="stopHint">진통이 시작되면 누르고, 끝나면 한 번 더 누르세요.</p>
+      <p class="peer-live" id="peerLive" hidden></p>
+      <div class="int-row">
+        <span class="int-label">이번 강도</span>
+        <div class="seg" id="intSeg" role="group" aria-label="이번 진통 강도">
+          <button type="button" data-int="약" aria-pressed="false">약</button>
+          <button type="button" data-int="중" aria-pressed="true">중</button>
+          <button type="button" data-int="강" aria-pressed="false">강</button>
+        </div>
+      </div>
+      <p class="int-note">‘진통 끝’을 누를 때 이 강도로 저장돼요.</p>
+      <button type="button" class="cancel-link" id="cancelBtn" hidden>잘못 눌렀어요 · 방금 것 취소</button>
+      <p class="t-msg" id="tMsg" hidden></p>
+    </section>
+
+    <section class="card" aria-labelledby="sumTitle">
+      <h2 id="sumTitle"><span class="em" aria-hidden="true">📊</span> 최근 1시간</h2>
+      <div class="sum-grid">
+        <div class="sum-cell"><span class="sv" id="sumCount">0</span><span class="sl">진통 횟수</span></div>
+        <div class="sum-cell"><span class="sv" id="sumDur">—</span><span class="sl">평균 지속</span></div>
+        <div class="sum-cell"><span class="sv" id="sumGap">—</span><span class="sl">평균 주기</span></div>
+      </div>
+      <div class="rule-alert" id="ruleAlert" hidden>
+        <span class="ra-e" id="raE" aria-hidden="true">🔔</span>
+        <span><span class="ra-t" id="raT"></span><span class="ra-s" id="raS"></span></span>
+      </div>
+      <p class="sum-foot" id="sumFoot">3회 이상 기록하면 5-1-1에 가까운지 알려드려요.</p>
+    </section>
+
+    <section class="card" aria-labelledby="callTitle">
+      <h2 id="callTitle"><span class="em" aria-hidden="true">📞</span> 병원에 전화</h2>
+      <div class="call-grid">
+        <a class="call" href="tel:0542555000">
+          <span class="c-l">주간 · 분만실</span>
+          <span class="c-n">054-255-5000</span>
+        </a>
+        <a class="call night" href="tel:0542303030">
+          <span class="c-l">야간 · 주말 · 공휴일</span>
+          <span class="c-n">054-230-3030</span>
+        </a>
+      </div>
+      <p class="call-note">포항여성아이병원 기준 — 초산은 <b>7~8분 간격 규칙적 진통</b> 또는 <b>양수 유출</b> 때 소망관 3층 분만실로 바로 가요. 야간·주말은 분만실 입구 호출벨을 눌러요.</p>
+    </section>
+
+    <section class="card" aria-labelledby="recTitle">
+      <div class="rec-head">
+        <h2 id="recTitle"><span class="em" aria-hidden="true">📝</span> 진통 기록 <span class="rec-n" id="recN">0</span></h2>
+        <button type="button" class="reset" id="resetBtn">전체 지우기</button>
+      </div>
+      <div class="confirm-box" id="resetConfirm" hidden>
+        <p>기록을 전부 지울까요? 되돌릴 수 없어요. (진행 중인 타이머는 그대로 둬요.)</p>
+        <div class="row">
+          <button type="button" class="mini danger" id="resetYes">전부 지우기</button>
+          <button type="button" class="mini" id="resetNo">취소</button>
+        </div>
+      </div>
+      <div class="rec-list" id="recList"></div>
+      <p class="rec-empty" id="recEmpty">아직 기록이 없어요.<br>위 스톱워치로 첫 진통을 재 보세요.</p>
+      <p class="rec-foot">시작 시각 · 지속 · 직전 진통과의 주기예요. 강도 배지를 누르면 약·중·강이 바뀌어요.</p>
+    </section>
+
+    <section class="card" aria-labelledby="rule511">
+      <h2 id="rule511"><span class="em" aria-hidden="true">⏱️</span> 5-1-1 법칙</h2>
+      <div class="rule-grid">
+        <div class="rule"><span class="rn">5</span><span class="rt">분 간격</span><span class="rc">진통 사이</span></div>
+        <div class="rule"><span class="rn">1</span><span class="rt">분 지속</span><span class="rc">한 번에</span></div>
+        <div class="rule"><span class="rn">1</span><span class="rt">시간 계속</span><span class="rc">같은 패턴</span></div>
+      </div>
+      <p class="card-note">3개가 함께 1시간 이어지면 병원에 갈 때예요. 초산은 조금 일러도 되니 <b>7~8분 간격</b>부터 분만실에 전화해도 괜찮아요.</p>
+    </section>
+
+    <section class="card" aria-labelledby="cmpTitle">
+      <h2 id="cmpTitle"><span class="em" aria-hidden="true">🤔</span> 가진통 vs 진진통</h2>
+      <table class="cmp">
+        <thead>
+          <tr><th scope="col"><span class="sr">구분</span></th><th scope="col">가진통</th><th scope="col">진진통</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">간격</th><td>불규칙, 줄지 않음</td><td>점점 짧아짐</td></tr>
+          <tr><th scope="row">지속</th><td>짧고 들쭉날쭉</td><td>점점 길어짐 (40~60초 이상)</td></tr>
+          <tr><th scope="row">강도</th><td>약하고 견딜 만함</td><td>점점 세짐, 말하기 어려움</td></tr>
+          <tr><th scope="row">자세</th><td>쉬거나 움직이면 완화</td><td>쉬어도 줄지 않음</td></tr>
+          <tr><th scope="row">아픈 곳</th><td>배 앞쪽 위주</td><td>허리·골반으로 퍼짐</td></tr>
+        </tbody>
+      </table>
+      <p class="card-note">확실한 신호는 <b>규칙적</b>이라는 것. 점점 짧고, 길고, 세지면 진진통이에요.</p>
+    </section>
+
+    <footer class="t-foot">
+      <p>기록은 배우자와 실시간으로 함께 쌓여요. 앱을 닫았다 열어도 진통 중이면 타이머가 이어져요.</p>
+      <p>5-1-1은 일반 산부인과 기준, 7~8분은 포항여성아이병원 안내 기준이에요. 판단이 애매하면 언제든 분만실로 전화하세요.</p>
+    </footer>
+  </div><!-- /view-timer -->
+</div>
+</template>
+
+<script>
+var SC = null;
+function initApp() {
+  'use strict';
+
+  var PRED = '2026-12-14';
+  var store = {
+    get: function (k) { try { return window.localStorage.getItem(k); } catch (e) { return null; } },
+    set: function (k, v) { try { window.localStorage.setItem(k, v); } catch (e) {} },
+    del: function (k) { try { window.localStorage.removeItem(k); } catch (e) {} }
+  };
+  var _rawSet = store.set, _rawDel = store.del;
+  store.set = function (k, v) { _rawSet(k, v); if (SC && !SC.applying) SC.pushKey(k, v); };
+  store.del = function (k) { _rawDel(k); if (SC && !SC.applying) SC.pushKey(k, null); };
+
+  var state = { filter: 'all' };
+  var $ = function (sel, root) { return (root || document).querySelector(sel); };
+  var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
+
+  function startOfToday() {
+    var n = new Date();
+    return new Date(n.getFullYear(), n.getMonth(), n.getDate());
+  }
+  function parseYmd(s) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || '');
+    if (!m) return null;
+    var d = new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+    if (d.getFullYear() !== Number(m[1]) || d.getMonth() !== Number(m[2]) - 1 || d.getDate() !== Number(m[3])) return null;
+    return d;
+  }
+  function ymd(d) {
+    var mm = String(d.getMonth() + 1); if (mm.length < 2) mm = '0' + mm;
+    var dd = String(d.getDate()); if (dd.length < 2) dd = '0' + dd;
+    return d.getFullYear() + '-' + mm + '-' + dd;
+  }
+  function koDate(d) { return d.getFullYear() + '년 ' + (d.getMonth() + 1) + '월 ' + d.getDate() + '일'; }
+  function addDays(d, n) { return new Date(d.getFullYear(), d.getMonth(), d.getDate() + n); }
+  function daysInMonth(y, m) { return new Date(y, m + 1, 0).getDate(); }
+  function addMonths(d, n) {
+    var y = d.getFullYear(), m = d.getMonth() + n;
+    var target = new Date(y, m, 1);
+    var day = Math.min(d.getDate(), daysInMonth(target.getFullYear(), target.getMonth()));
+    return new Date(target.getFullYear(), target.getMonth(), day);
+  }
+  function diffDays(from, to) {
+    var a = new Date(from.getFullYear(), from.getMonth(), from.getDate());
+    var b = new Date(to.getFullYear(), to.getMonth(), to.getDate());
+    return Math.round((b - a) / 86400000);
+  }
+
+  /* ---------- dates ---------- */
+  var birthInput = $('#birthDate');
+  var clearBtn = $('#clearBirth');
+  var ddayBig = $('#ddayBig');
+  var ddayCap = $('#ddayCap');
+  var baseInfo = $('#baseInfo');
+
+  var MS = [
+    { id: 'ms7', kind: 'd', n: 7, key: '7' },
+    { id: 'ms30', kind: 'd', n: 30, key: '30' },
+    { id: 'ms60', kind: 'd', n: 60, key: '60' },
+    { id: 'ms90', kind: 'd', n: 90, key: '90' },
+    { id: 'ms3m', kind: 'm', n: 3, key: '3m' }
+  ];
+
+  function renderDates() {
+    var saved = store.get('baby_birth_date');
+    var savedDate = parseYmd(saved);
+    var est = !savedDate;
+    var base = savedDate || parseYmd(PRED);
+    var today = startOfToday();
+    var toBase = diffDays(today, base);
+
+    if (est) {
+      birthInput.value = '';
+      clearBtn.hidden = true;
+    } else {
+      birthInput.value = ymd(savedDate);
+      clearBtn.hidden = false;
+    }
+
+    if (toBase > 0) {
+      ddayBig.textContent = 'D-' + toBase;
+      ddayCap.textContent = est ? '출산 예정일까지' : '출산 예정일까지';
+    } else if (toBase === 0) {
+      ddayBig.textContent = 'D-DAY';
+      ddayCap.textContent = est ? '오늘 출산 예정일' : '오늘 태어났어요';
+    } else {
+      ddayBig.textContent = 'D+' + (-toBase);
+      ddayCap.textContent = '출생 후';
+    }
+
+    if (est) {
+      baseInfo.textContent = '출산 예정일 ' + koDate(base) + ' 기준이에요. 실제 출생일을 넣으면 다시 계산해요.';
+    } else {
+      var dayNo = -toBase;
+      var tail = dayNo > 0 ? '태어난 지 ' + dayNo + '일째' : (dayNo === 0 ? '태어난 날' : '출산 예정');
+      baseInfo.textContent = '출생일 ' + koDate(base) + ' · ' + tail + ' · 마감일은 출생일부터 계산해요.';
+    }
+
+    MS.forEach(function (m) {
+      var el = document.getElementById(m.id);
+      var tile = el ? el.closest('.ms') : null;
+      if (!el) return;
+      var deadline = m.kind === 'd' ? addDays(base, m.n) : addMonths(base, m.n);
+      var remain = diffDays(today, deadline);
+      var txt;
+      if (remain > 0) txt = 'D-' + remain;
+      else if (remain === 0) txt = 'D-DAY';
+      else txt = est ? 'D+' + (-remain) : '지남';
+      el.textContent = txt;
+      el.setAttribute('title', m.key + ' 마감 ' + koDate(deadline) + (remain < 0 ? ' (지났어요)' : ''));
+      if (tile) {
+        if (!est && remain < 0) tile.classList.add('past');
+        else tile.classList.remove('past');
+      }
+    });
+  }
+
+  /* ---------- checks ---------- */
+  function refreshProgress() {
+    var boxes = $$('input.chk');
+    var total = boxes.length;
+    var done = 0;
+    boxes.forEach(function (b) { if (b.checked) done++; });
+
+    $('#doneN').textContent = String(done);
+    $('#totalN').textContent = String(total);
+    var pct = total ? Math.round((done / total) * 100) : 0;
+    $('#pctN').textContent = pct + '%';
+    $('#barFill').style.width = pct + '%';
+    $('#bar').setAttribute('aria-valuenow', String(pct));
+
+    var left = total - done;
+    $('#leftN').textContent = String(left);
+    $('#allDone').hidden = !(total > 0 && done === total);
+
+    $$('.stage').forEach(function (sec) {
+      var bs = $$('input.chk', sec);
+      var d = 0;
+      bs.forEach(function (b) { if (b.checked) d++; });
+      var countEl = $('.count', sec);
+      if (countEl) countEl.textContent = d + '/' + bs.length;
+      sec.classList.toggle('is-done', bs.length > 0 && d === bs.length);
+
+      var stageNo = sec.getAttribute('data-stage');
+      var dot = $('.dot[data-goto="' + stageNo + '"]');
+      if (dot) {
+        dot.classList.toggle('full', bs.length > 0 && d === bs.length);
+        dot.classList.toggle('partial', d > 0 && d < bs.length);
+      }
+    });
+  }
+
+  function applyFilter() {
+    var f = state.filter;
+    var anyStage = false;
+    var anyVisible = false;
+
+    $$('.stage').forEach(function (sec) {
+      var stageNo = sec.getAttribute('data-stage');
+      var stageOK = f === 'all' || f === 'left' || f === 'due' || f === ('s' + stageNo);
+      var visibleHere = 0;
+
+      $$('.item', sec).forEach(function (it) {
+        var box = $('input.chk', it);
+        var visible = true;
+        if (f === 'left') visible = !box.checked;
+        else if (f === 'due') visible = it.hasAttribute('data-due');
+        it.hidden = !visible;
+        if (visible) visibleHere++;
+      });
+
+      var note = $('.stage-note', sec);
+      var prep = $('.prep', sec);
+      var notesOK = (f === 'all' || f === ('s' + stageNo));
+      if (note) note.hidden = !notesOK;
+      if (prep) prep.hidden = !(notesOK || f === 'left');
+
+      var show = stageOK && visibleHere > 0;
+      sec.hidden = !show;
+      if (show) { anyVisible = true; anyStage = true; }
+    });
+
+    $('#emptyState').hidden = anyVisible;
+    $$('.extra').forEach(function (ex) { ex.hidden = f !== 'all'; });
+
+    $$('#filters .chip').forEach(function (chip) {
+      chip.setAttribute('aria-pressed', chip.getAttribute('data-filter') === f ? 'true' : 'false');
+    });
+  }
+
+  /* ---------- events ---------- */
+  document.addEventListener('change', function (e) {
+    var t = e.target;
+    if (!t) return;
+
+    if (t.matches && t.matches('input.chk')) {
+      var key = t.getAttribute('data-key');
+      if (!key) return;
+      if (t.checked) store.set(key, '1');
+      else store.del(key);
+      var row = t.closest('.item');
+      if (row) row.classList.toggle('done', t.checked);
+      refreshProgress();
+      applyFilter();
+      return;
+    }
+
+    if (t.id === 'birthDate') {
+      var d = parseYmd(t.value);
+      if (d) {
+        store.set('baby_birth_date', ymd(d));
+      } else {
+        store.del('baby_birth_date');
+        t.value = '';
+      }
+      renderDates();
+      return;
+    }
+
+    if (t.id === 'babyNameInput') {
+      var v = t.value.replace(/\s+/g, ' ').trim();
+      if (v) {
+        store.set('note_baby_name', v);
+        $('#babyNameText').textContent = v;
+        t.value = v;
+      } else {
+        store.del('note_baby_name');
+        $('#babyNameText').textContent = '꽃봄이';
+      }
+    }
+  });
+
+  clearBtn.addEventListener('click', function () {
+    store.del('baby_birth_date');
+    birthInput.value = '';
+    renderDates();
+    birthInput.focus();
+  });
+
+  $('#filters').addEventListener('click', function (e) {
+    var btn = e.target.closest('.chip');
+    if (!btn) return;
+    state.filter = btn.getAttribute('data-filter');
+    applyFilter();
+    var firstStage = $('.stage:not([hidden])');
+    if (state.filter.indexOf('s') === 0 && firstStage) {
+      window.scrollTo({ top: Math.max(0, firstStage.getBoundingClientRect().top + window.pageYOffset - 96), behavior: 'smooth' });
+    }
+  });
+
+  $('#stepDots').addEventListener('click', function (e) {
+    var dot = e.target.closest('.dot');
+    if (!dot) return;
+    state.filter = 's' + dot.getAttribute('data-goto');
+    applyFilter();
+    var sec = $('.stage[data-stage="' + dot.getAttribute('data-goto') + '"]');
+    if (sec) {
+      window.scrollTo({ top: Math.max(0, sec.getBoundingClientRect().top + window.pageYOffset - 96), behavior: 'smooth' });
+    }
+  });
+
+  /* ================= 진통 타이머 ================= */
+  var sess = {
+    get: function (k) { try { return window.sessionStorage.getItem(k); } catch (e) { return null; } },
+    set: function (k, v) { try { window.sessionStorage.setItem(k, v); } catch (e) {} }
+  };
+
+  var K_ACTIVE = 'cont_active_start';
+  var K_REC = 'cont_r_';
+  var K_INT = 'cont_intensity';
+  var K_TAB = 'baby_tab';
+
+  var tabbar = $('#tabbar');
+  var viewCheck = $('#view-check');
+  var viewTimer = $('#view-timer');
+  var tabTimerBtn = $('.tabbar button[data-tab="timer"]');
+  var tHero = $('#tHero');
+  var stopBtn = $('#stopBtn');
+  var stopState = $('#stopState');
+  var stopTime = $('#stopTime');
+  var stopAction = $('#stopAction');
+  var stopHint = $('#stopHint');
+  var cancelBtn = $('#cancelBtn');
+  var tMsg = $('#tMsg');
+  var intSeg = $('#intSeg');
+  var sumCount = $('#sumCount');
+  var sumDur = $('#sumDur');
+  var sumGap = $('#sumGap');
+  var sumFoot = $('#sumFoot');
+  var ruleAlert = $('#ruleAlert');
+  var raE = $('#raE');
+  var raT = $('#raT');
+  var raS = $('#raS');
+  var recList = $('#recList');
+  var recN = $('#recN');
+  var recEmpty = $('#recEmpty');
+  var resetBtn = $('#resetBtn');
+  var resetConfirm = $('#resetConfirm');
+  var resetYes = $('#resetYes');
+  var resetNo = $('#resetNo');
+
+  var T = {
+    active: null,
+    recs: [],
+    intensity: '중',
+    pendingDel: null,
+    tick: null,
+    lastTap: 0,
+    msgTimer: null,
+    lastSum: 0
+  };
+
+  function p2(n) { return (n < 10 ? '0' : '') + n; }
+  function fmtMS(sec) {
+    sec = Math.max(0, Math.floor(sec));
+    return Math.floor(sec / 60) + ':' + p2(sec % 60);
+  }
+  function fmtClock(ms) {
+    var sec = Math.max(0, Math.floor(ms / 1000));
+    var h = Math.floor(sec / 3600);
+    var m = Math.floor((sec % 3600) / 60);
+    var s = sec % 60;
+    if (h > 0) return h + ':' + p2(m) + ':' + p2(s);
+    return p2(m) + ':' + p2(s);
+  }
+  function fmtHMS(ms) {
+    var d = new Date(ms);
+    return p2(d.getHours()) + ':' + p2(d.getMinutes()) + ':' + p2(d.getSeconds());
+  }
+  function dayStart(ms) {
+    var d = new Date(ms);
+    return new Date(d.getFullYear(), d.getMonth(), d.getDate()).getTime();
+  }
+  function dayLabel(ms) {
+    var d = new Date(ms);
+    var wd = ['일', '월', '화', '수', '목', '금', '토'][d.getDay()];
+    var base = (d.getMonth() + 1) + '월 ' + d.getDate() + '일 (' + wd + ')';
+    var diff = Math.round((dayStart(Date.now()) - dayStart(ms)) / 86400000);
+    if (diff === 0) return '오늘 · ' + base;
+    if (diff === 1) return '어제 · ' + base;
+    return d.getFullYear() + '년 ' + base;
+  }
+
+  function loadRecs() {
+    var out = [];
+    try {
+      var n = window.localStorage.length;
+      for (var i = 0; i < n; i++) {
+        var k = window.localStorage.key(i);
+        if (!k || k.indexOf(K_REC) !== 0) continue;
+        var raw = window.localStorage.getItem(k);
+        if (!raw) continue;
+        var o = null;
+        try { o = JSON.parse(raw); } catch (e) { o = null; }
+        if (!o || typeof o.s !== 'number' || typeof o.e !== 'number') continue;
+        if (!(o.e > o.s)) continue;
+        var it = (o.i === '약' || o.i === '중' || o.i === '강') ? o.i : '중';
+        out.push({ id: k.slice(K_REC.length), s: o.s, e: o.e, i: it, by: (typeof o.by === 'string' ? o.by : null) });
+      }
+    } catch (e) {}
+    out.sort(function (a, b) { return a.s - b.s; });
+    return out;
+  }
+  function saveRec(r) {
+    try { window.localStorage.setItem(K_REC + r.id, JSON.stringify({ s: r.s, e: r.e, i: r.i, by: r.by || null })); } catch (e) {}
+    if (SC && !SC.applying) SC.pushRec(r);
+  }
+  function dropRec(id) {
+    try { window.localStorage.removeItem(K_REC + id); } catch (e) {}
+    if (SC && !SC.applying) SC.pushRecDeleted(id);
+  }
+
+  function showMsg(text, sticky) {
+    tMsg.textContent = text;
+    tMsg.hidden = false;
+    if (T.msgTimer) { window.clearTimeout(T.msgTimer); T.msgTimer = null; }
+    if (!sticky) {
+      T.msgTimer = window.setTimeout(function () { tMsg.hidden = true; }, 6000);
+    }
+  }
+  function hideMsg() {
+    if (T.msgTimer) { window.clearTimeout(T.msgTimer); T.msgTimer = null; }
+    tMsg.hidden = true;
+  }
+
+  function syncIntSeg() {
+    $$('#intSeg button').forEach(function (b) {
+      b.setAttribute('aria-pressed', b.getAttribute('data-int') === T.intensity ? 'true' : 'false');
+    });
+  }
+
+  function renderHero() {
+    var live = T.active !== null;
+    tHero.classList.toggle('is-live', live);
+    tabTimerBtn.classList.toggle('has-live', live);
+    stopState.textContent = live ? '진통 중' : '대기 중';
+    stopAction.textContent = live ? '진통 끝 (기록)' : '진통 시작';
+    stopBtn.setAttribute('aria-label', live ? '진통 끝, 기록하기' : '진통 시작');
+    stopHint.textContent = live
+      ? '끝나면 다시 눌러 기록해요. 앱을 닫아도 계속돼요.'
+      : '진통이 시작되면 누르고, 끝나면 한 번 더 누르세요.';
+    cancelBtn.hidden = !live;
+    updateClock();
+  }
+
+  function updateClock() {
+    var ms = T.active === null ? 0 : (Date.now() - T.active);
+    var txt = fmtClock(ms);
+    if (stopTime.textContent !== txt) stopTime.textContent = txt;
+    stopTime.classList.toggle('long', txt.length > 5);
+  }
+
+  function trailingRun(recs, maxGapSec, minDurSec) {
+    var n = 0;
+    for (var i = recs.length - 1; i >= 0; i--) {
+      var r = recs[i];
+      if ((r.e - r.s) / 1000 < minDurSec) break;
+      n++;
+      if (i > 0 && (r.s - recs[i - 1].s) / 1000 > maxGapSec) break;
+    }
+    return n;
+  }
+  function ruleLevel(recs) {
+    if (recs.length < 3) return null;
+    if (trailingRun(recs, 300, 50) >= 3) return 'full';
+    if (trailingRun(recs, 420, 40) >= 3) return 'near';
+    return null;
+  }
+
+  function renderSummary() {
+    var now = Date.now();
+    var from = now - 3600000;
+    var recent = T.recs.filter(function (r) { return r.s >= from; });
+
+    sumCount.textContent = String(recent.length);
+
+    if (recent.length) {
+      var durSum = 0;
+      for (var i = 0; i < recent.length; i++) durSum += (recent[i].e - recent[i].s) / 1000;
+      sumDur.textContent = fmtMS(durSum / recent.length);
+    } else {
+      sumDur.textContent = '—';
+    }
+
+    if (recent.length >= 2) {
+      var gapSum = 0;
+      var gapN = 0;
+      for (var j = 1; j < recent.length; j++) {
+        gapSum += (recent[j].s - recent[j - 1].s) / 1000;
+        gapN++;
+      }
+      sumGap.textContent = fmtMS(gapSum / gapN);
+    } else {
+      sumGap.textContent = '—';
+    }
+
+    if (!T.recs.length) {
+      sumFoot.textContent = '기록이 3개 이상 쌓이면 5-1-1에 가까운지 알려드려요.';
+    } else if (!recent.length) {
+      var lr = T.recs[T.recs.length - 1];
+      sumFoot.textContent = '최근 1시간 기록은 없어요 · 마지막은 ' + fmtHMS(lr.s) + ' (지속 ' + fmtMS((lr.e - lr.s) / 1000) + ')';
+    } else {
+      sumFoot.textContent = '지속·주기는 최근 1시간 기록 기준이에요.';
+    }
+
+    var lv = ruleLevel(T.recs);
+    ruleAlert.hidden = !lv;
+    if (lv) {
+      ruleAlert.classList.toggle('hot', lv === 'full');
+      if (lv === 'full') {
+        raE.textContent = '🔔';
+        raT.textContent = '5-1-1 들어왔어요';
+        raS.textContent = '3회 연속 5분 이하 간격에 50초 이상 지속. 지금 분만실로 전화해 보세요.';
+      } else {
+        raE.textContent = '👀';
+        raT.textContent = '병원에 갈 때가 가까워요';
+        raS.textContent = '3회 연속 7분 이하 간격에 40초 이상 지속. 이 병원은 7~8분부터 내원 안내해요.';
+      }
+    }
+  }
+
+  function buildRow(r, idx) {
+    var el = document.createElement('div');
+    el.className = 'rec';
+    el.setAttribute('data-id', r.id);
+
+    var main = document.createElement('div');
+    main.className = 'rec-main';
+
+    var a = document.createElement('div');
+    a.className = 'rec-a';
+    var rt = document.createElement('span');
+    rt.className = 'rt';
+    rt.textContent = fmtHMS(r.s);
+    var rs = document.createElement('span');
+    rs.className = 'rs';
+    var ord = (idx + 1) + '번째';
+    var who = (SC && r.by && r.by !== SC.devId) ? '👫 ' : '';
+    if (idx > 0) {
+      rs.textContent = who + '주기 ' + fmtMS((r.s - T.recs[idx - 1].s) / 1000) + ' · ' + ord;
+    } else {
+      rs.textContent = who + '첫 기록 · ' + ord;
+    }
+    a.appendChild(rt);
+    a.appendChild(rs);
+
+    var b = document.createElement('div');
+    b.className = 'rec-b';
+    var rd = document.createElement('span');
+    rd.className = 'rd';
+    rd.textContent = fmtMS((r.e - r.s) / 1000);
+    var rl = document.createElement('span');
+    rl.className = 'rl';
+    rl.textContent = '지속';
+    b.appendChild(rd);
+    b.appendChild(rl);
+
+    main.appendChild(a);
+    main.appendChild(b);
+    el.appendChild(main);
+
+    var tools = document.createElement('div');
+    tools.className = 'rec-tools';
+
+    if (T.pendingDel === r.id) {
+      var yes = document.createElement('button');
+      yes.type = 'button';
+      yes.className = 'mini tiny danger';
+      yes.setAttribute('data-act', 'del-yes');
+      yes.textContent = '삭제';
+      var no = document.createElement('button');
+      no.type = 'button';
+      no.className = 'mini tiny';
+      no.setAttribute('data-act', 'del-no');
+      no.textContent = '취소';
+      tools.appendChild(yes);
+      tools.appendChild(no);
+    } else {
+      var ib = document.createElement('button');
+      ib.type = 'button';
+      ib.className = 'int-badge';
+      ib.setAttribute('data-int', r.i);
+      ib.setAttribute('data-act', 'cycle-int');
+      ib.setAttribute('aria-label', '강도 ' + r.i + ', 눌러서 바꾸기');
+      ib.textContent = r.i;
+      var del = document.createElement('button');
+      del.type = 'button';
+      del.className = 'rec-del';
+      del.setAttribute('data-act', 'del-ask');
+      del.setAttribute('aria-label', '이 기록 삭제');
+      del.textContent = '✕';
+      tools.appendChild(ib);
+      tools.appendChild(del);
+    }
+    el.appendChild(tools);
+    return el;
+  }
+
+  function renderList() {
+    while (recList.firstChild) recList.removeChild(recList.firstChild);
+    recN.textContent = String(T.recs.length);
+    recEmpty.hidden = T.recs.length > 0;
+    if (!T.recs.length) return;
+
+    var lastDay = null;
+    for (var i = T.recs.length - 1; i >= 0; i--) {
+      var r = T.recs[i];
+      var ds = dayStart(r.s);
+      if (ds !== lastDay) {
+        lastDay = ds;
+        var hd = document.createElement('div');
+        hd.className = 'rec-date';
+        hd.textContent = dayLabel(r.s);
+        recList.appendChild(hd);
+      }
+      recList.appendChild(buildRow(r, i));
+    }
+  }
+
+  function startContraction() {
+    var now = Date.now();
+    T.active = now;
+    T.lastTap = now;
+    store.set(K_ACTIVE, String(now));
+    hideMsg();
+    renderHero();
+    renderSummary();
+  }
+
+  function endContraction() {
+    if (T.active === null) return;
+    var now = Date.now();
+    var dur = now - T.active;
+    if (dur < 5000) {
+      T.active = null;
+      store.del(K_ACTIVE);
+      renderHero();
+      showMsg('5초가 안 돼서 기록하지 않았어요.');
+      return;
+    }
+    var start = T.active;
+    var rec = { id: String(start), s: start, e: now, i: T.intensity, by: (SC ? SC.devId : null) };
+    saveRec(rec);
+    T.recs.push(rec);
+    T.recs.sort(function (a, b) { return a.s - b.s; });
+    T.active = null;
+    T.lastTap = now;
+    store.del(K_ACTIVE);
+    renderHero();
+    renderList();
+    renderSummary();
+
+    var idx = -1;
+    for (var i = 0; i < T.recs.length; i++) if (T.recs[i].id === rec.id) { idx = i; break; }
+    var txt = fmtMS(dur / 1000) + ' 기록했어요';
+    if (idx > 0) txt += ' · 주기 ' + fmtMS((rec.s - T.recs[idx - 1].s) / 1000);
+    showMsg(txt);
+  }
+
+  stopBtn.addEventListener('click', function () {
+    var now = Date.now();
+    if (now - T.lastTap < 600) return;
+    T.lastTap = now;
+    if (T.active === null) startContraction();
+    else endContraction();
+  });
+
+  cancelBtn.addEventListener('click', function () {
+    T.active = null;
+    store.del(K_ACTIVE);
+    renderHero();
+    showMsg('방금 시작한 진통을 취소했어요.');
+  });
+
+  intSeg.addEventListener('click', function (e) {
+    var b = e.target.closest('button[data-int]');
+    if (!b) return;
+    var v = b.getAttribute('data-int');
+    if (v !== '약' && v !== '중' && v !== '강') return;
+    T.intensity = v;
+    store.set(K_INT, v);
+    syncIntSeg();
+  });
+
+  recList.addEventListener('click', function (e) {
+    var btn = e.target.closest('button[data-act]');
+    if (!btn) return;
+    var rowEl = btn.closest('.rec');
+    var id = rowEl ? rowEl.getAttribute('data-id') : null;
+    if (!id) return;
+    var act = btn.getAttribute('data-act');
+
+    if (act === 'del-ask') {
+      T.pendingDel = id;
+      renderList();
+      return;
+    }
+    if (act === 'del-no') {
+      T.pendingDel = null;
+      renderList();
+      return;
+    }
+    if (act === 'del-yes') {
+      dropRec(id);
+      T.recs = T.recs.filter(function (r) { return r.id !== id; });
+      T.pendingDel = null;
+      renderList();
+      renderSummary();
+      return;
+    }
+    if (act === 'cycle-int') {
+      var order = ['약', '중', '강'];
+      var cur = btn.getAttribute('data-int');
+      var next = order[(order.indexOf(cur) + 1) % 3];
+      for (var i = 0; i < T.recs.length; i++) {
+        if (T.recs[i].id === id) {
+          T.recs[i].i = next;
+          saveRec(T.recs[i]);
+          break;
+        }
+      }
+      renderList();
+    }
+  });
+
+  resetBtn.addEventListener('click', function () {
+    resetConfirm.hidden = false;
+    resetBtn.hidden = true;
+  });
+  resetNo.addEventListener('click', function () {
+    resetConfirm.hidden = true;
+    resetBtn.hidden = false;
+  });
+  resetYes.addEventListener('click', function () {
+    T.recs.slice().forEach(function (r) { dropRec(r.id); });
+    T.recs = [];
+    T.pendingDel = null;
+    resetConfirm.hidden = true;
+    resetBtn.hidden = false;
+    renderList();
+    renderSummary();
+    showMsg('기록을 모두 지웠어요.');
+  });
+
+  function setTab(name, doScroll) {
+    var isTimer = name === 'timer';
+    viewCheck.hidden = isTimer;
+    viewTimer.hidden = !isTimer;
+    $$('.tabbar button').forEach(function (b) {
+      b.setAttribute('aria-selected', b.getAttribute('data-tab') === name ? 'true' : 'false');
+    });
+    sess.set(K_TAB, name);
+    if (isTimer) {
+      renderHero();
+      renderList();
+      renderSummary();
+    }
+    if (doScroll) window.scrollTo({ top: 0, behavior: 'auto' });
+  }
+
+  tabbar.addEventListener('click', function (e) {
+    var b = e.target.closest('button[data-tab]');
+    if (!b) return;
+    var name = b.getAttribute('data-tab');
+    if (name === 'timer' && viewTimer.hidden === false) return;
+    if (name === 'check' && viewCheck.hidden === false) return;
+    setTab(name, true);
+  });
+
+  function syncTabH() {
+    try {
+      document.documentElement.style.setProperty('--tab-h', (tabbar.offsetHeight || 58) + 'px');
+    } catch (e) {}
+  }
+
+  function startTicking() {
+    if (T.tick) return;
+    T.tick = window.setInterval(function () {
+      if (document.hidden) return;
+      updateClock();
+      var n = Date.now();
+      if (n - T.lastSum > 5000) {
+        T.lastSum = n;
+        renderSummary();
+      }
+    }, 500);
+  }
+
+  /* timer init */
+  var savedActive = store.get(K_ACTIVE);
+  var actN = savedActive === null ? NaN : Number(savedActive);
+  if (isFinite(actN) && actN > 0) T.active = actN;
+  else if (savedActive !== null) store.del(K_ACTIVE);
+
+  var savedInt = store.get(K_INT);
+  if (savedInt === '약' || savedInt === '중' || savedInt === '강') T.intensity = savedInt;
+  syncIntSeg();
+
+  T.recs = loadRecs();
+  syncTabH();
+
+  var startTab = 'check';
+  if (T.active !== null) startTab = 'timer';
+  else if (sess.get(K_TAB) === 'timer') startTab = 'timer';
+  setTab(startTab, false);
+
+  if (T.active !== null && Date.now() - T.active > 3 * 3600000) {
+    showMsg('앱을 닫아 둔 동안 3시간 넘게 돌았어요. 이미 끝난 진통이면 취소하거나 ‘진통 끝’을 누르세요.', true);
+  }
+
+  startTicking();
+
+  window.addEventListener('resize', syncTabH);
+  window.addEventListener('orientationchange', syncTabH);
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden) return;
+    updateClock();
+    renderSummary();
+  });
+
+  /* ---------- init: read only, never write defaults ---------- */
+  $$('input.chk').forEach(function (b) {
+    var key = b.getAttribute('data-key');
+    if (key && store.get(key) === '1') {
+      b.checked = true;
+      var row = b.closest('.item');
+      if (row) row.classList.add('done');
+    }
+  });
+
+  var savedName = store.get('note_baby_name');
+  if (savedName) {
+    $('#babyNameText').textContent = savedName;
+    $('#babyNameInput').value = savedName;
+  }
+
+  renderDates();
+  refreshProgress();
+  applyFilter();
+
+  return {
+    store: store,
+    T: T,
+    K_REC: K_REC,
+    K_ACTIVE: K_ACTIVE,
+    loadRecs: loadRecs,
+    renderList: renderList,
+    renderSummary: renderSummary,
+    renderHero: renderHero,
+    renderDates: renderDates,
+    refreshProgress: refreshProgress,
+    applyFilter: applyFilter,
+    syncIntSeg: syncIntSeg,
+    updateClock: updateClock,
+    showMsg: showMsg
+  };
+}
+</script>
+
+<script>
+/* ================= 잠금(지문·PIN) + 부부 실시간 공유 ================= */
+var SC = null;
+
+(function () {
+  'use strict';
+
+  var DB_BASE = 'https://flowerbom-baby-default-rtdb.asia-southeast1.firebasedatabase.app';
+  var K_ROOM = 'bom_room_v1', K_CRED = 'bom_cred_v1', K_DEV = 'bom_dev_v1',
+      K_PIN = 'bom_pin_v1', K_FAIL = 'bom_fail_v1', K_HIDE = 'bom_hide_v1';
+  var ITERS = 120000;
+  var LOCK_AFTER_MS = 10 * 60 * 1000;
+
+  var ls = {
+    get: function (k) { try { return window.localStorage.getItem(k); } catch (e) { return null; } },
+    set: function (k, v) { try { window.localStorage.setItem(k, v); } catch (e) {} },
+    del: function (k) { try { window.localStorage.removeItem(k); } catch (e) {} }
+  };
+
+  function hexToBytes(h) {
+    var a = new Uint8Array(h.length / 2);
+    for (var i = 0; i < a.length; i++) a[i] = parseInt(h.substr(i * 2, 2), 16);
+    return a;
+  }
+  function bytesToHex(b) {
+    var s = '';
+    for (var i = 0; i < b.length; i++) s += ('0' + b[i].toString(16)).slice(-2);
+    return s;
+  }
+  function b64(buf) {
+    var b = new Uint8Array(buf), s = '';
+    for (var i = 0; i < b.length; i++) s += String.fromCharCode(b[i]);
+    return window.btoa(s);
+  }
+  function unb64(str) {
+    var s = window.atob(str), b = new Uint8Array(s.length);
+    for (var i = 0; i < s.length; i++) b[i] = s.charCodeAt(i);
+    return b;
+  }
+  function b64url(buf) { return b64(buf).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''); }
+  function fromB64url(s) {
+    s = String(s).replace(/-/g, '+').replace(/_/g, '/');
+    while (s.length % 4) s += '=';
+    return unb64(s);
+  }
+  function pbkdf2(pin, saltHex, iters) {
+    var enc = new TextEncoder();
+    return window.crypto.subtle.importKey('raw', enc.encode(pin), 'PBKDF2', false, ['deriveBits'])
+      .then(function (key) {
+        return window.crypto.subtle.deriveBits(
+          { name: 'PBKDF2', salt: hexToBytes(saltHex), iterations: iters, hash: 'SHA-256' }, key, 256);
+      })
+      .then(function (bits) { return bytesToHex(new Uint8Array(bits)); });
+  }
+
+  var DEV = ls.get(K_DEV) || ('d' + Math.random().toString(36).slice(2, 10));
+  ls.set(K_DEV, DEV);
+
+  /* ---------- 방(초대 링크) ---------- */
+  function roomFromString(s) {
+    if (!s) return null;
+    var t = String(s).trim();
+    var m = /(?:^|[#?&])k=([A-Za-z0-9]{16,64})/.exec(t);
+    if (m) return m[1];
+    if (/^[A-Za-z0-9]{16,64}$/.test(t)) return t;
+    return null;
+  }
+  var room = null;
+  (function () {
+    var h = (location.hash || '').replace(/^#/, '');
+    var r = roomFromString(h) || roomFromString(h.replace(/^k=/, ''));
+    if (r) { room = r; ls.set(K_ROOM, room); }
+    else room = ls.get(K_ROOM);
+    if (room && !/[A-Za-z0-9]{16,64}/.test(room)) room = null;
+  })();
+
+  function dbUrl(path) {
+    return DB_BASE + '/share/' + room + (path ? '/' + path : '') + '.json';
+  }
+
+  /* ---------- DOM ---------- */
+  var lockRoot = document.getElementById('lockRoot');
+  var lockCard = document.getElementById('lockCard');
+  var lockMsg = document.getElementById('lockMsg');
+  var lockSub = document.getElementById('lockSub');
+  var pinDots = document.getElementById('pinDots');
+  var pinPad = document.getElementById('pinPad');
+  var bioBtn = document.getElementById('bioBtn');
+  var bioTxt = document.getElementById('bioTxt');
+  var inviteBox = document.getElementById('inviteBox');
+  var inviteInput = document.getElementById('inviteInput');
+  var inviteBtn = document.getElementById('inviteBtn');
+  var syncChip = document.getElementById('syncChip');
+  var pinModal = document.getElementById('pinModal');
+  var pinModalTitle = document.getElementById('pinModalTitle');
+  var pinModalSub = document.getElementById('pinModalSub');
+  var pinModalInput = document.getElementById('pinModalInput');
+  var pinModalMsg = document.getElementById('pinModalMsg');
+
+  /* ---------- PIN ---------- */
+  var pinObj = null;
+  var entered = '';
+  var busy = false;
+  var fails = Number(ls.get(K_FAIL) || 0);
+
+  function loadCachedPin() {
+    var raw = ls.get(K_PIN);
+    if (!raw) return null;
+    try {
+      var o = JSON.parse(raw);
+      if (o && o.salt && o.hash) return o;
+    } catch (e) {}
+    return null;
+  }
+
+  function msg(text, ok) {
+    lockMsg.textContent = text || '';
+    lockMsg.className = 'lock-msg' + (ok ? ' ok' : '');
+  }
+
+  function renderDots() {
+    var len = pinObj ? Number(pinObj.len || 4) : 4;
+    if (pinDots.childNodes.length !== len) {
+      while (pinDots.firstChild) pinDots.removeChild(pinDots.firstChild);
+      for (var i = 0; i < len; i++) pinDots.appendChild(document.createElement('i'));
+    }
+    var dots = pinDots.childNodes;
+    for (var j = 0; j < dots.length; j++) dots[j].className = j < entered.length ? 'on' : '';
+  }
+
+  function shake() {
+    lockCard.classList.remove('shake');
+    void lockCard.offsetWidth;
+    lockCard.classList.add('shake');
+    if (navigator.vibrate) { try { navigator.vibrate(60); } catch (e) {} }
+  }
+
+  function tryPin() {
+    if (!pinObj || busy) return;
+    if (entered.length !== Number(pinObj.len || 4)) return;
+    busy = true;
+    pbkdf2(entered, pinObj.salt, Number(pinObj.iters || ITERS)).then(function (hash) {
+      busy = false;
+      if (hash === pinObj.hash) {
+        fails = 0; ls.set(K_FAIL, '0');
+        msg('');
+        unlock();
+      } else {
+        fails += 1; ls.set(K_FAIL, String(fails));
+        entered = ''; renderDots(); shake();
+        msg(fails >= 3 ? 'PIN이 맞지 않아요. (지문 등록한 기기면 지문으로 열 수 있어요)' : 'PIN이 맞지 않아요. 다시 입력해 주세요.');
+      }
+    }).catch(function () {
+      busy = false;
+      msg('이 브라우저에서 PIN 확인을 할 수 없어요.');
+    });
+  }
+
+  function pushDigit(d) {
+    if (busy) return;
+    if (d === 'del') entered = entered.slice(0, -1);
+    else if (d === 'clear') entered = '';
+    else if (/^[0-9]$/.test(d)) {
+      var max = pinObj ? Number(pinObj.len || 4) : 6;
+      if (entered.length < max) entered += d;
+    }
+    renderDots();
+    if (pinObj && entered.length === Number(pinObj.len || 4)) {
+      window.setTimeout(tryPin, 90);
+    }
+  }
+
+  if (pinPad) {
+    pinPad.addEventListener('click', function (e) {
+      var b = e.target.closest('button[data-k]');
+      if (!b) return;
+      pushDigit(b.getAttribute('data-k'));
+    });
+  }
+
+  /* ---------- 지문 (WebAuthn) ---------- */
+  function bioAvailable() {
+    return !!(window.PublicKeyCredential && window.crypto && window.crypto.subtle && window.isSecureContext);
+  }
+  function hasCred() { return !!ls.get(K_CRED); }
+
+  function refreshBioButton() {
+    if (!bioBtn) return;
+    var cr = hasCred();
+    bioBtn.hidden = !(cr && bioAvailable());
+    bioTxt.textContent = '지문으로 열기';
+  }
+
+  function registerBio(nextMsg) {
+    if (!bioAvailable()) { msg('이 브라우저는 지문 인식을 지원하지 않아요. PIN으로 열어 주세요.'); return; }
+    var uid = new Uint8Array(16);
+    window.crypto.getRandomValues(uid);
+    navigator.credentials.create({
+      publicKey: {
+        challenge: window.crypto.getRandomValues(new Uint8Array(32)),
+        rp: { name: '꽃봄이 체크리스트' },
+        user: { id: uid, name: 'flowerbom', displayName: '꽃봄이' },
+        pubKeyCredParams: [{ type: 'public-key', alg: -7 }, { type: 'public-key', alg: -257 }],
+        authenticatorSelection: { authenticatorAttachment: 'platform', userVerification: 'required', residentKey: 'preferred' },
+        attestation: 'none',
+        timeout: 60000
+      }
+    }).then(function (cred) {
+      ls.set(K_CRED, b64url(cred.rawId));
+      refreshBioButton();
+      if (nextMsg) msg(nextMsg, true);
+      else msg('이 기기 지문을 등록했어요. 다음부터 지문으로 열 수 있어요.', true);
+    }).catch(function (err) {
+      if (err && err.name === 'NotAllowedError') msg('지문 등록을 취소했어요. PIN으로 열 수 있어요.');
+      else msg('지문을 등록하지 못했어요. 이 기기에 지문(얼굴) 인식이 설정돼 있는지 확인해 주세요. PIN은 그대로 쓸 수 있어요.');
+    });
+  }
+
+  function askBio() {
+    var id = ls.get(K_CRED);
+    if (!id || !bioAvailable()) return;
+    navigator.credentials.get({
+      publicKey: {
+        challenge: window.crypto.getRandomValues(new Uint8Array(32)),
+        allowCredentials: [{ type: 'public-key', id: fromB64url(id) }],
+        userVerification: 'required',
+        timeout: 60000
+      }
+    }).then(function () { msg(''); unlock(); }).catch(function (err) {
+      if (err && err.name === 'NotAllowedError') msg('지문 인식이 취소됐어요. PIN으로 열어 주세요.');
+      else msg('지문으로 열지 못했어요. PIN으로 열어 주세요.');
+    });
+  }
+
+  if (bioBtn) bioBtn.addEventListener('click', askBio);
+
+  /* ---------- 잠금 해제 ---------- */
+  var booted = false;
+  function unlock() {
+    if (booted) return;
+    booted = true;
+    var mount = document.getElementById('appMount');
+    var tpl = document.getElementById('appTpl');
+    if (tpl && mount && mount.childElementCount === 0) {
+      mount.appendChild(tpl.content.cloneNode(true));
+    }
+    lockRoot.hidden = true;
+    document.body.classList.remove('is-locked');
+    window.scrollTo(0, 0);
+    try {
+      window.APP = window.initApp ? window.initApp() : null;
+    } catch (e) {
+      if (window.console) console.error(e);
+    }
+    if (SC) { SC.attach(window.APP); SC.start(); }
+  }
+
+  /* ---------- PIN 모달 ---------- */
+  var pinCb = null;
+  function askPin(title, sub, cb) {
+    pinCb = cb;
+    pinModalTitle.textContent = title;
+    pinModalSub.textContent = sub;
+    pinModalInput.value = '';
+    pinModalMsg.textContent = '';
+    pinModal.hidden = false;
+    window.setTimeout(function () { pinModalInput.focus(); }, 60);
+  }
+  function closePinModal() {
+    pinModal.hidden = true;
+    pinCb = null;
+  }
+  if (pinModal) {
+    document.getElementById('pinModalCancel').addEventListener('click', closePinModal);
+    document.getElementById('pinModalOk').addEventListener('click', function () {
+      var v = (pinModalInput.value || '').replace(/[^0-9]/g, '');
+      if (v.length < 4 || v.length > 6) { pinModalMsg.textContent = '4~6자리 숫자를 넣어 주세요.'; return; }
+      var cb = pinCb;
+      closePinModal();
+      if (cb) cb(v);
+    });
+    pinModalInput.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter') document.getElementById('pinModalOk').click();
+    });
+  }
+
+  function note(text) {
+    var el = document.getElementById('secNote');
+    if (!el) return;
+    el.textContent = text;
+    window.setTimeout(function () {
+      if (el.textContent === text) {
+        el.textContent = '체크·출생일·진통 기록은 두 사람 폰에 실시간으로 함께 저장돼요. 잠금을 풀어야만 내용이 보여요.';
+      }
+    }, 6000);
+  }
+
+  function changePin() {
+    askPin('PIN 바꾸기', '새 PIN 4~6자리를 입력해 주세요.', function (p1) {
+      askPin('한 번 더', '같은 PIN을 한 번 더 입력해 주세요.', function (p2) {
+        if (p1 !== p2) { note('PIN이 서로 달라요. 다시 시도해 주세요.'); return; }
+        var salt = bytesToHex(window.crypto.getRandomValues(new Uint8Array(16)));
+        pbkdf2(p1, salt, ITERS).then(function (hash) {
+          var o = { salt: salt, hash: hash, iters: ITERS, len: p1.length };
+          pinObj = o;
+          ls.set(K_PIN, JSON.stringify(o));
+          entered = ''; renderDots();
+          if (SC) SC.send('pin', o);
+          note('PIN을 바꿨어요. 배우자 폰에도 새 PIN이 적용돼요.');
+        });
+      });
+    });
+  }
+
+  function copyInvite() {
+    if (!room) { note('아직 초대 링크가 없어요. 잠금 화면에서 연결해 주세요.'); return; }
+    var url = location.origin + location.pathname + '#k=' + room;
+    var done = function () { note('초대 링크를 복사했어요. 카톡으로 배우자에게 보내 주세요.'); };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(done).catch(function () { window.prompt('이 링크를 복사해 주세요', url); });
+    } else {
+      window.prompt('이 링크를 복사해 주세요', url);
+    }
+  }
+
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    if (!t || !t.closest) return;
+    var b = t.closest('#btnBio, #btnPin, #btnInvite, #btnLock');
+    if (!b) return;
+    var id = b.id;
+    if (id === 'btnBio') {
+      if (hasCred()) {
+        ls.del(K_CRED);
+        refreshBioButton();
+        registerBio();
+        note('이 기기 지문을 새로 등록했어요.');
+      } else {
+        registerBio();
+        note('이 기기 지문을 등록했어요.');
+      }
+    } else if (id === 'btnPin') {
+      changePin();
+    } else if (id === 'btnInvite') {
+      copyInvite();
+    } else if (id === 'btnLock') {
+      location.reload();
+    }
+  });
+
+  /* ---------- 초대 링크 입력 ---------- */
+  if (inviteBtn) {
+    inviteBtn.addEventListener('click', function () {
+      var r = roomFromString(inviteInput.value);
+      if (!r) { msg('링크가 올바르지 않아요. 받은 링크를 그대로 붙여넣어 주세요.'); return; }
+      room = r;
+      ls.set(K_ROOM, r);
+      if (SC) { SC.room = r; }
+      msg('연결했어요.', true);
+      inviteBox.hidden = true;
+      loadPin().then(ready);
+    });
+  }
+
+  /* ---------- 부팅 ---------- */
+  function loadPin() {
+    pinObj = loadCachedPin();
+    if (pinObj) return Promise.resolve(pinObj);
+    if (!room) return Promise.resolve(null);
+    return fetch(dbUrl('pin'), { cache: 'no-store' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (o) {
+        if (o && o.salt && o.hash) {
+          pinObj = o;
+          ls.set(K_PIN, JSON.stringify(o));
+        }
+        return pinObj;
+      })
+      .catch(function () { return null; });
+  }
+
+  function ready() {
+    refreshBioButton();
+    if (!room) {
+      inviteBox.hidden = false;
+      lockSub.innerHTML = '둘만 보는 앱이에요.<br>초대 링크로 이 기기를 연결해 주세요.';
+      pinPad.setAttribute('disabled', 'disabled');
+      msg('');
+      return;
+    }
+    if (!pinObj) {
+      inviteBox.hidden = false;
+      lockSub.innerHTML = 'PIN을 불러오지 못했어요.<br>전원이 켜진 상태인지 확인하거나 초대 링크로 연결해 주세요.';
+      return;
+    }
+    renderDots();
+    if (hasCred() && bioAvailable()) {
+      lockSub.innerHTML = '지문으로 열거나 PIN을 입력해 주세요.';
+      window.setTimeout(function () { askBio(); }, 350);
+    } else if (bioAvailable()) {
+      lockSub.innerHTML = 'PIN 4자리를 입력해 주세요.<br>열고 나면 이 기기 지문도 등록할 수 있어요.';
+    } else {
+      lockSub.innerHTML = 'PIN 4자리를 입력해 주세요.';
+    }
+    if (fails >= 3) msg('PIN을 세 번 넘게 틀렸어요. 천천히 다시 입력해 주세요.');
+  }
+
+  /* ================= 실시간 공유 ================= */
+  function buildBody(path, value) {
+    var seg = path.split('/'), body = {}, cur = body;
+    for (var i = 0; i < seg.length - 1; i++) { cur[seg[i]] = {}; cur = cur[seg[i]]; }
+    cur[seg[seg.length - 1]] = value;
+    return body;
+  }
+
+  var online = true;
+  function setChip(state) {
+    if (!syncChip) return;
+    online = state;
+    syncChip.hidden = state;
+  }
+
+  SC = {
+    devId: DEV,
+    room: room,
+    app: null,
+    applying: false,
+    ready: false,
+    es: null,
+    live: {},
+    q: [],
+    busySend: false,
+    peerTimer: null,
+
+    attach: function (app) { this.app = app; },
+
+    start: function () {
+      var self = this;
+      if (!this.room) { setChip(true); return; }
+      fetch(dbUrl(''), { cache: 'no-store' })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (data) {
+          self.ready = true;
+          if (data) self.apply('/', data, true);
+        })
+        .catch(function () { self.ready = true; setChip(false); })
+        .then(function () { self.listen(); self.pump(); self.watchPeer(); });
+    },
+
+    listen: function () {
+      var self = this;
+      if (!this.room || !window.EventSource) return;
+      try {
+        var es = new EventSource(dbUrl(''));
+        this.es = es;
+        es.addEventListener('open', function () { setChip(true); self.pump(); });
+        es.addEventListener('put', function (e) {
+          var d = null;
+          try { d = JSON.parse(e.data); } catch (err) { return; }
+          self.apply(d.path || '/', d.data, d.path === '/');
+        });
+        es.addEventListener('patch', function (e) {
+          var d = null;
+          try { d = JSON.parse(e.data); } catch (err) { return; }
+          var base = d.path || '/';
+          var data = d.data || {};
+          if (base === '/') {
+            for (var k in data) if (Object.prototype.hasOwnProperty.call(data, k)) self.apply('/' + k, data[k], false);
+          } else {
+            self.apply(base, data, false);
+          }
+        });
+        es.addEventListener('error', function () { setChip(false); });
+      } catch (e) { setChip(false); }
+    },
+
+    /* ---- 로컬 변경 → 서버 ---- */
+    pushKey: function (k, v) {
+      if (!this.room || this.applying) return;
+      if (k.indexOf('chk_') === 0) { this.send('checks/' + k, v === null ? null : 1); return; }
+      if (k === 'baby_birth_date') { this.send('meta/birthDate', v); return; }
+      if (k === 'note_baby_name') { this.send('meta/babyName', v); return; }
+      if (k === 'cont_intensity') { this.send('meta/intensity', v); return; }
+      if (k === 'cont_active_start') {
+        this.send('live/' + this.devId, v === null ? null : { s: Number(v), t: Date.now() });
+        return;
+      }
+    },
+    pushRec: function (r) {
+      if (!this.room || this.applying) return;
+      this.send('recs/' + r.id, { s: r.s, e: r.e, i: r.i, by: r.by || this.devId });
+    },
+    pushRecDeleted: function (id) {
+      if (!this.room || this.applying) return;
+      this.send('recs/' + id, null);
+    },
+
+    send: function (path, value) {
+      if (!this.room) return;
+      this.q.push({ p: path, v: value });
+      this.pump();
+    },
+    pump: function () {
+      var self = this;
+      if (this.busySend || !this.q.length || !this.room) return;
+      var item = this.q.shift();
+      this.busySend = true;
+      fetch(dbUrl(''), {
+        method: 'PATCH',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(buildBody(item.p, item.v === undefined ? null : item.v))
+      }).then(function (r) {
+        self.busySend = false;
+        if (!r.ok) { self.q.unshift(item); setChip(false); self.later(); return; }
+        setChip(true);
+        self.pump();
+      }).catch(function () {
+        self.busySend = false;
+        self.q.unshift(item);
+        setChip(false);
+        self.later();
+      });
+    },
+    later: function () {
+      var self = this;
+      if (this.retryT) return;
+      this.retryT = window.setTimeout(function () { self.retryT = null; self.pump(); }, 2500);
+    },
+
+    /* ---- 서버 변경 → 화면 ---- */
+    apply: function (path, data, full) {
+      var app = this.app;
+      if (!app) return;
+      this.applying = true;
+      try {
+        if (path === '/' || path === '') this.applyAll(data || {}, full);
+        else if (path === '/checks') this.applyChecks(data || {}, !!full);
+        else if (path.indexOf('/checks/') === 0) this.applyCheck(path.slice(8), data);
+        else if (path === '/recs') this.applyRecs(data || {}, !!full);
+        else if (path.indexOf('/recs/') === 0) this.applyRec(path.slice(6), data);
+        else if (path === '/meta') this.applyMeta(data || {});
+        else if (path.indexOf('/meta/') === 0) this.applyMetaKey(path.slice(6), data);
+        else if (path === '/live') this.applyLive(data || {}, false);
+        else if (path.indexOf('/live/') === 0) this.applyLiveKey(path.slice(6), data);
+        else if (path === '/pin') this.applyPin(data);
+      } finally {
+        this.applying = false;
+      }
+    },
+
+    applyAll: function (data, full) {
+      if (!data) return;
+      if (data.checks !== undefined) this.applyChecks(data.checks || {}, true);
+      if (data.recs !== undefined) this.applyRecs(data.recs || {}, true);
+      if (data.meta !== undefined) this.applyMeta(data.meta || {});
+      if (data.live !== undefined) this.applyLive(data.live || {}, true);
+      if (data.pin && data.pin.salt) this.applyPin(data.pin);
+    },
+
+    applyCheck: function (key, val) {
+      var app = this.app;
+      if (!key || !key.indexOf) return;
+      var on = !(val === null || val === 0 || val === false || val === undefined);
+      if (on) app.store.set(key, '1'); else app.store.del(key);
+      var inp = document.querySelector('input.chk[data-key="' + key + '"]');
+      if (inp) {
+        inp.checked = on;
+        var row = inp.closest('.item');
+        if (row) row.classList.toggle('done', on);
+      }
+    },
+    applyChecks: function (obj, full) {
+      var app = this.app;
+      var inputs = document.querySelectorAll('input.chk');
+      if (full) {
+        for (var i = 0; i < inputs.length; i++) {
+          var k = inputs[i].getAttribute('data-key');
+          if (!obj || !obj[k]) this.applyCheck(k, null);
+        }
+      }
+      for (var key in obj) {
+        if (!Object.prototype.hasOwnProperty.call(obj, key)) continue;
+        if (key.indexOf('chk_') !== 0) continue;
+        this.applyCheck(key, obj[key]);
+      }
+      app.refreshProgress();
+      app.applyFilter();
+    },
+
+    applyRec: function (id, val) {
+      if (!id) return;
+      var app = this.app;
+      var key = app.K_REC + id;
+      if (val && typeof val === 'object' && typeof val.s === 'number' && typeof val.e === 'number') {
+        var item = {
+          s: val.s, e: val.e,
+          i: (val.i === '약' || val.i === '중' || val.i === '강') ? val.i : '중',
+          by: (typeof val.by === 'string' ? val.by : null)
+        };
+        try { window.localStorage.setItem(key, JSON.stringify(item)); } catch (e) {}
+      } else {
+        try { window.localStorage.removeItem(key); } catch (e) {}
+      }
+      app.T.recs = app.loadRecs();
+      app.renderList();
+      app.renderSummary();
+    },
+    applyRecs: function (obj, full) {
+      var app = this.app;
+      if (full) {
+        var kill = [];
+        try {
+          for (var i = 0; i < window.localStorage.length; i++) {
+            var k = window.localStorage.key(i);
+            if (k && k.indexOf(app.K_REC) === 0) kill.push(k);
+          }
+        } catch (e) {}
+        for (var j = 0; j < kill.length; j++) { try { window.localStorage.removeItem(kill[j]); } catch (e) {} }
+      }
+      for (var id in obj) {
+        if (!Object.prototype.hasOwnProperty.call(obj, id)) continue;
+        this.applyRec(id, obj[id]);
+      }
+      app.T.recs = app.loadRecs();
+      app.renderList();
+      app.renderSummary();
+    },
+
+    applyMeta: function (obj) {
+      var app = this.app;
+      if (!obj) return;
+      if ('birthDate' in obj) this.applyMetaKey('birthDate', obj.birthDate);
+      if ('babyName' in obj) this.applyMetaKey('babyName', obj.babyName);
+      if ('intensity' in obj) this.applyMetaKey('intensity', obj.intensity);
+    },
+    applyMetaKey: function (key, val) {
+      var app = this.app;
+      if (key === 'birthDate') {
+        var inp = document.getElementById('birthDate');
+        if (val && /^\d{4}-\d{2}-\d{2}$/.test(val)) {
+          app.store.set('baby_birth_date', val);
+          if (inp) inp.value = val;
+        } else {
+          app.store.del('baby_birth_date');
+          if (inp) inp.value = '';
+        }
+        app.renderDates();
+      } else if (key === 'babyName') {
+        var v = (val || '').toString().slice(0, 12);
+        var ni = document.getElementById('babyNameInput');
+        if (v) {
+          app.store.set('note_baby_name', v);
+          if (ni) ni.value = v;
+          var t = document.getElementById('babyNameText');
+          if (t) t.textContent = v;
+        } else {
+          app.store.del('note_baby_name');
+          if (ni) ni.value = '';
+          var t2 = document.getElementById('babyNameText');
+          if (t2) t2.textContent = '꽃봄이';
+        }
+      } else if (key === 'intensity') {
+        if (val === '약' || val === '중' || val === '강') {
+          app.store.set('cont_intensity', val);
+          app.T.intensity = val;
+          app.syncIntSeg();
+        }
+      }
+    },
+
+    applyLive: function (obj, full) {
+      if (full) this.live = {};
+      for (var k in obj) {
+        if (!Object.prototype.hasOwnProperty.call(obj, k)) continue;
+        this.applyLiveKey(k, obj[k]);
+      }
+      this.renderPeer();
+    },
+    applyLiveKey: function (devId, val) {
+      if (!devId) return;
+      if (val && typeof val === 'object' && typeof val.s === 'number') this.live[devId] = val;
+      else delete this.live[devId];
+      this.renderPeer();
+    },
+    applyPin: function (pin) {
+      if (!pin || !pin.salt || !pin.hash) return;
+      if (pinObj && pinObj.hash === pin.hash) return;
+      pinObj = pin;
+      ls.set(K_PIN, JSON.stringify(pin));
+    },
+
+    watchPeer: function () {
+      var self = this;
+      if (this.peerTimer) return;
+      this.peerTimer = window.setInterval(function () { self.renderPeer(); }, 1000);
+    },
+    renderPeer: function () {
+      var el = document.getElementById('peerLive');
+      if (!el) return;
+      var best = null, now = Date.now();
+      for (var k in this.live) {
+        if (!Object.prototype.hasOwnProperty.call(this.live, k)) continue;
+        if (k === this.devId) continue;
+        var v = this.live[k];
+        if (!v || typeof v.s !== 'number') continue;
+        if (now - v.s > 3 * 3600 * 1000) continue;
+        if (!best || v.s > best.s) best = v;
+      }
+      if (!best) { el.hidden = true; return; }
+      var sec = Math.floor((now - best.s) / 1000);
+      var mm = Math.floor(sec / 60), ss = sec % 60;
+      el.hidden = false;
+      el.textContent = '👫 배우자가 지금 재고 있어요 · ' + mm + ':' + (ss < 10 ? '0' + ss : ss);
+    }
+  };
+
+  /* ---------- 자동 잠금 ---------- */
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden) { ls.set(K_HIDE, String(Date.now())); return; }
+    var t = Number(ls.get(K_HIDE) || 0);
+    if (booted && t && Date.now() - t > LOCK_AFTER_MS) {
+      ls.del(K_HIDE);
+      location.reload();
+    }
+    ls.del(K_HIDE);
+  });
+
+  /* ---------- 시작 ---------- */
+  document.body.classList.add('is-locked');
+  setChip(true);
+  loadPin().then(ready).catch(function () { ready(); });
+})();
+
+</script>
+</body>
+</html>
