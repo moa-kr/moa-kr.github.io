@@ -3535,13 +3535,13 @@ var SC = null;
       return;
     }
     renderDots();
+    var n = Number(pinObj.len || 4);
     if (hasCred() && bioAvailable()) {
-      lockSub.innerHTML = '지문으로 열거나 PIN을 입력해 주세요.';
-      window.setTimeout(function () { askBio(); }, 350);
+      lockSub.innerHTML = '지문으로 열거나 PIN ' + n + '자리를 입력해 주세요.';
     } else if (bioAvailable()) {
-      lockSub.innerHTML = 'PIN 4자리를 입력해 주세요.<br>열고 나면 이 기기 지문도 등록할 수 있어요.';
+      lockSub.innerHTML = 'PIN ' + n + '자리를 입력해 주세요.<br>열고 나면 이 기기 지문도 등록할 수 있어요.';
     } else {
-      lockSub.innerHTML = 'PIN 4자리를 입력해 주세요.';
+      lockSub.innerHTML = 'PIN ' + n + '자리를 입력해 주세요.';
     }
     if (fails >= 3) msg('PIN을 세 번 넘게 틀렸어요. 천천히 다시 입력해 주세요.');
   }
