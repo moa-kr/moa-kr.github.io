@@ -3610,7 +3610,8 @@ var SC = null;
         es.addEventListener('put', function (e) {
           var d = null;
           try { d = JSON.parse(e.data); } catch (err) { return; }
-          self.apply(d.path || '/', d.data, d.path === '/');
+          // put = 해당 경로의 전체 값 → 그 하위 트리는 서버 값이 정본
+          self.apply(d.path || '/', d.data, true);
         });
         es.addEventListener('patch', function (e) {
           var d = null;
