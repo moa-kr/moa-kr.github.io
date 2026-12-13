@@ -3547,13 +3547,6 @@ var SC = null;
   }
 
   /* ================= 실시간 공유 ================= */
-  function buildBody(path, value) {
-    var seg = path.split('/'), body = {}, cur = body;
-    for (var i = 0; i < seg.length - 1; i++) { cur[seg[i]] = {}; cur = cur[seg[i]]; }
-    cur[seg[seg.length - 1]] = value;
-    return body;
-  }
-
   var online = true;
   function setChip(state) {
     if (!syncChip) return;
@@ -3646,10 +3639,10 @@ var SC = null;
       if (this.busySend || !this.q.length || !this.room) return;
       var item = this.q.shift();
       this.busySend = true;
-      fetch(dbUrl(''), {
-        method: 'PATCH',
+      fetch(dbUrl(item.p), {
+        method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(buildBody(item.p, item.v === undefined ? null : item.v))
+        body: JSON.stringify(item.v === undefined ? null : item.v)
       }).then(function (r) {
         self.busySend = false;
         if (!r.ok) { self.q.unshift(item); setChip(false); self.later(); return; }
