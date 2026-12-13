@@ -3606,7 +3606,10 @@ var SC = null;
       try {
         var es = new EventSource(dbUrl(''));
         this.es = es;
-        es.addEventListener('open', function () { setChip(true); self.pump(); });
+        es.addEventListener('open', function () {
+          if (self.downT) { window.clearTimeout(self.downT); self.downT = null; }
+          setChip(true); self.pump();
+        });
         es.addEventListener('put', function (e) {
           var d = null;
           try { d = JSON.parse(e.data); } catch (err) { return; }
@@ -3624,7 +3627,11 @@ var SC = null;
             self.apply(base, data, false);
           }
         });
-        es.addEventListener('error', function () { setChip(false); });
+        es.addEventListener('error', function () {
+          // EventSource는 스스로 다시 붙는다. 10초 넘게 끊겨 있을 때만 알린다.
+          if (self.downT) return;
+          self.downT = window.setTimeout(function () { self.downT = null; setChip(false); }, 10000);
+        });
       } catch (e) { setChip(false); }
     },
 
