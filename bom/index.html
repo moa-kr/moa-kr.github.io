@@ -3722,6 +3722,8 @@ var SC = null;
         var row = inp.closest('.item');
         if (row) row.classList.toggle('done', on);
       }
+      app.refreshProgress();
+      app.applyFilter();
     },
     applyChecks: function (obj, full) {
       var app = this.app;
