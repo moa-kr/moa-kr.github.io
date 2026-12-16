@@ -3,9 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#FBF3E8" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#1E1A18" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#FBF3E8">
 <title>꽃봄이 출생 후 체크리스트</title>
 <meta name="robots" content="noindex,nofollow,noarchive">
 <meta name="referrer" content="no-referrer">
@@ -38,28 +37,7 @@
     --font-body:Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
     --font-display:Jua, Pretendard, -apple-system, "Apple SD Gothic Neo", system-ui, sans-serif;
   }
-  @media (prefers-color-scheme: dark){
-    :root{
-      --bg:#1E1A18;
-      --paper:#282220;
-      --paper-2:#2F2825;
-      --ink:#F2E8DD;
-      --muted:#B3A396;
-      --line:#3B322C;
-      --line-strong:#4C4139;
-      --mint:#7FC9B4;
-      --mint-soft:#223833;
-      --mint-ink:#9BDCC8;
-      --peach:#F19A83;
-      --peach-soft:#3A2723;
-      --peach-ink:#F7BCA9;
-      --sun:#E7BE63;
-      --sun-soft:#352C1B;
-      --sun-ink:#F0CE86;
-      --danger:#F08A72;
-      --shadow:0 14px 34px -24px rgba(0,0,0,.8);
-    }
-  }
+  
   *{box-sizing:border-box}
   html{-webkit-text-size-adjust:100%}
   body{
@@ -214,7 +192,7 @@
   }
   .dot.partial{background:var(--mint-soft); color:var(--mint-ink); border-color:var(--mint)}
   .dot.full{background:var(--mint); color:#fff; border-color:var(--mint)}
-  @media (prefers-color-scheme: dark){ .dot.full{color:#12211D} }
+  
   .dot:focus-visible{outline:2px solid var(--mint); outline-offset:2px}
 
   /* ---------- dday card ---------- */
@@ -328,10 +306,7 @@
   .ms:nth-child(3n) .ms-d{color:var(--peach-ink)}
   .ms.past, .ms.past:nth-child(2n), .ms.past:nth-child(3n){border-color:var(--danger); background:var(--peach-soft)}
   .ms.past .ms-d, .ms.past:nth-child(2n) .ms-d, .ms.past:nth-child(3n) .ms-d{color:var(--danger)}
-  @media (prefers-color-scheme: dark){
-    .ms:nth-child(2n){background:var(--mint-soft)}
-    .ms:nth-child(3n){background:var(--peach-soft)}
-  }
+  
   .name-row{
     display:flex; align-items:center; gap:8px;
     margin-top:9px;
@@ -357,6 +332,15 @@
   }
   #babyNameInput::placeholder{color:var(--muted); opacity:.7}
   #babyNameInput:focus-visible{outline:none; border-bottom-color:var(--mint)}
+
+
+  .birth-record{margin-top:9px;padding-top:8px;border-top:1px dotted var(--line)}
+  .birth-record-title{font-size:10.5px;font-weight:700;letter-spacing:.05em;color:var(--muted);margin-bottom:6px}
+  .birth-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+  .birth-grid label,.birth-cry label{display:block;font-size:10.5px;font-weight:700;color:var(--muted);margin-bottom:2px}
+  .birth-grid input,.birth-cry input{width:100%;min-width:0;font:inherit;font-size:14px;color:var(--ink);background:transparent;border:0;border-bottom:1px dashed var(--line-strong);border-radius:0;padding:2px 2px 3px}
+  .birth-grid input:focus-visible,.birth-cry input:focus-visible{outline:none;border-bottom-color:var(--mint)}
+  .birth-cry{margin-top:8px}
 
   /* ---------- index card / summary ---------- */
   .card{
@@ -496,10 +480,7 @@
     color:var(--bg);
   }
   .chip[aria-pressed="true"] b{color:var(--bg); opacity:.75}
-  @media (prefers-color-scheme: dark){
-    .chip[aria-pressed="true"]{background:var(--mint); border-color:var(--mint); color:#14201C}
-    .chip[aria-pressed="true"] b{color:#14201C}
-  }
+  
   .chip:focus-visible{outline:2px solid var(--mint); outline-offset:2px}
   @media (min-width:760px){
     .filters{flex-wrap:wrap; overflow:visible}
@@ -565,7 +546,7 @@
     padding:3px 9px;
   }
   .stage.is-done .count{background:var(--mint); border-color:var(--mint); color:#fff}
-  @media (prefers-color-scheme: dark){ .stage.is-done .count{color:#14201C} }
+  
   .items{padding-top:4px}
   .item{
     position:relative;
@@ -610,9 +591,7 @@
     opacity:0;
     transition:transform .16s, opacity .16s;
   }
-  @media (prefers-color-scheme: dark){
-    .item .box::after{border-color:#14201C}
-  }
+  
   .item .chk:checked + .box{
     background:var(--mint);
     border-color:var(--mint);
@@ -876,9 +855,7 @@
     box-shadow:0 2px 8px -5px rgba(0,0,0,.5);
   }
   .tabbar button:focus-visible{outline:2px solid var(--mint); outline-offset:2px}
-  @media (prefers-color-scheme: dark){
-    .tabbar button[aria-selected="true"]{background:var(--mint); color:#14201C}
-  }
+  
   .tabbar .live-pip{
     display:none;
     width:6px; height:6px;
@@ -976,10 +953,7 @@
   }
   .t-hero.is-live .stop-state,
   .t-hero.is-live .stop-action{color:var(--peach-ink)}
-  @media (prefers-color-scheme: dark){
-    .stop{background:radial-gradient(circle at 50% 32%, var(--mint-soft), var(--paper) 82%)}
-    .t-hero.is-live .stop{background:radial-gradient(circle at 50% 30%, var(--peach-soft), var(--paper) 84%)}
-  }
+  
   .stop-hint{font-size:11.5px; color:var(--muted); line-height:1.5}
 
   .int-row{
@@ -1213,7 +1187,7 @@
   }
   .mini.tiny{padding:4px 10px; font-size:11px; min-height:29px}
   .mini.danger{background:var(--danger); border-color:var(--danger); color:#fff}
-  @media (prefers-color-scheme: dark){ .mini.danger{color:#1E1A18} }
+  
 
   .rec-list{display:grid; gap:0; margin-top:2px}
   .rec-date{
@@ -1550,6 +1524,16 @@
         <div class="name-row">
           <label for="babyNameInput">아기 이름</label>
           <input id="babyNameInput" type="text" maxlength="12" placeholder="꽃봄이" autocomplete="off" enterkeyhint="done">
+        </div>
+
+        <div class="birth-record">
+          <div class="birth-record-title">출생 기록</div>
+          <div class="birth-grid">
+            <div><label for="birthTime">태어난 시간</label><input id="birthTime" type="time" autocomplete="off"></div>
+            <div><label for="birthWeight">몸무게(g)</label><input id="birthWeight" type="number" inputmode="numeric" min="0" max="9999" placeholder="3200" autocomplete="off"></div>
+            <div><label for="birthHeight">키(cm)</label><input id="birthHeight" type="number" inputmode="decimal" min="0" max="99" step="0.1" placeholder="50.0" autocomplete="off"></div>
+          </div>
+          <div class="birth-cry"><label for="birthCry">첫 울음 한 줄</label><input id="birthCry" type="text" maxlength="80" placeholder="우렁차게 울었어요" autocomplete="off" enterkeyhint="done"></div>
         </div>
         <div class="ms-row">
           <div class="ms" data-ms="7">
@@ -2552,6 +2536,17 @@ function initApp() {
     }
   });
 
+
+  ['birthTime','birthWeight','birthHeight','birthCry'].forEach(function(id){
+    var el=document.getElementById(id);
+    if(!el) return;
+    el.addEventListener('change',function(){
+      var v=el.value.trim();
+      if(v) store.set('birth_'+id.slice(5).toLowerCase(),v);
+      else store.del('birth_'+id.slice(5).toLowerCase());
+    });
+  });
+
   clearBtn.addEventListener('click', function () {
     store.del('baby_birth_date');
     birthInput.value = '';
@@ -3116,6 +3111,12 @@ function initApp() {
     $('#babyNameInput').value = savedName;
   }
 
+
+  ['birthTime','birthWeight','birthHeight','birthCry'].forEach(function(id){
+    var v=store.get('birth_'+id.slice(5).toLowerCase());
+    if(v) document.getElementById(id).value=v;
+  });
+
   renderDates();
   refreshProgress();
   applyFilter();
@@ -3597,6 +3598,7 @@ var SC = null;
       if (bd) this.send('meta/birthDate', bd);
       var nm = app.store.get('note_baby_name');
       if (nm) this.send('meta/babyName', nm);
+      var br={}; ['time','weight','height','cry'].forEach(function(f){var v=app.store.get('birth_'+f); if(v) br[f]=v;}); if(Object.keys(br).length) this.send('meta/birthRecord',br);
       if (app.T.intensity) this.send('meta/intensity', app.T.intensity);
     },
 
@@ -3641,6 +3643,7 @@ var SC = null;
       if (k.indexOf('chk_') === 0) { this.send('checks/' + k, v === null ? null : 1); return; }
       if (k === 'baby_birth_date') { this.send('meta/birthDate', v); return; }
       if (k === 'note_baby_name') { this.send('meta/babyName', v); return; }
+      if (k.indexOf('birth_')===0 && k!=='baby_birth_date') { var br={}; ['time','weight','height','cry'].forEach(function(f){var val=localStorage.getItem('birth_'+f); if(val) br[f]=val;}); this.send('meta/birthRecord',Object.keys(br).length?br:null); return; }
       if (k === 'cont_intensity') { this.send('meta/intensity', v); return; }
       if (k === 'cont_active_start') {
         this.send('live/' + this.devId, v === null ? null : { s: Number(v), t: Date.now() });
@@ -3794,6 +3797,7 @@ var SC = null;
       if (!obj) return;
       if ('birthDate' in obj) this.applyMetaKey('birthDate', obj.birthDate);
       if ('babyName' in obj) this.applyMetaKey('babyName', obj.babyName);
+      if ('birthRecord' in obj) this.applyMetaKey('birthRecord', obj.birthRecord);
       if ('intensity' in obj) this.applyMetaKey('intensity', obj.intensity);
     },
     applyMetaKey: function (key, val) {
@@ -3822,6 +3826,14 @@ var SC = null;
           var t2 = document.getElementById('babyNameText');
           if (t2) t2.textContent = '꽃봄이';
         }
+      } else if (key === 'birthRecord') {
+        var rec=val||{};
+        [['time','birthTime'],['weight','birthWeight'],['height','birthHeight'],['cry','birthCry']].forEach(function(pair){
+          var v=(rec[pair[0]]||'').toString().slice(0,80);
+          var el=document.getElementById(pair[1]);
+          if(v){app.store.set('birth_'+pair[0],v); if(el) el.value=v;}
+          else {app.store.del('birth_'+pair[0]); if(el) el.value='';}
+        });
       } else if (key === 'intensity') {
         if (val === '약' || val === '중' || val === '강') {
           app.store.set('cont_intensity', val);
