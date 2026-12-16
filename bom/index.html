@@ -342,6 +342,14 @@
   .birth-grid input:focus-visible,.birth-cry input:focus-visible{outline:none;border-bottom-color:var(--mint)}
   .birth-cry{margin-top:8px}
 
+
+  .birth-photo{margin-top:10px}
+  .birth-photo label{display:block;font-size:10.5px;font-weight:700;color:var(--muted);margin-bottom:4px}
+  .birth-photo-box{display:flex;align-items:center;gap:10px}
+  .birth-photo img{width:84px;height:84px;object-fit:cover;border-radius:14px;border:1px solid var(--line)}
+  .birth-photo .photo-btn{font:inherit;font-size:13px;font-weight:700;color:var(--mint-ink);background:var(--mint-soft);border:1px solid var(--line);border-radius:999px;padding:8px 14px;cursor:pointer}
+  .birth-photo .photo-del{font:inherit;font-size:12px;color:var(--muted);background:transparent;border:0;cursor:pointer;padding:4px}
+
   /* ---------- index card / summary ---------- */
   .card{
     position:relative;
@@ -1534,6 +1542,16 @@
             <div><label for="birthHeight">키(cm)</label><input id="birthHeight" type="number" inputmode="decimal" min="0" max="99" step="0.1" placeholder="50.0" autocomplete="off"></div>
           </div>
           <div class="birth-cry"><label for="birthCry">첫 울음 한 줄</label><input id="birthCry" type="text" maxlength="80" placeholder="우렁차게 울었어요" autocomplete="off" enterkeyhint="done"></div>
+
+          <div class="birth-photo">
+            <label>첫 사진</label>
+            <div class="birth-photo-box">
+              <img id="birthPhotoImg" alt="꽃봄이 첫 사진" hidden>
+              <button type="button" class="photo-btn" id="birthPhotoBtn">사진 넣기</button>
+              <button type="button" class="photo-del" id="birthPhotoDel" hidden>지우기</button>
+              <input id="birthPhotoInput" type="file" accept="image/*" hidden>
+            </div>
+          </div>
         </div>
         <div class="ms-row">
           <div class="ms" data-ms="7">
@@ -2546,6 +2564,33 @@ function initApp() {
       else store.del('birth_'+id.slice(5).toLowerCase());
     });
   });
+
+
+  (function(){
+    var btn=document.getElementById('birthPhotoBtn'), input=document.getElementById('birthPhotoInput'),
+        img=document.getElementById('birthPhotoImg'), del=document.getElementById('birthPhotoDel');
+    if(!btn||!input||!img||!del) return;
+    function show(v){
+      if(v){img.src=v;img.hidden=false;del.hidden=false;btn.textContent='사진 바꾸기';}
+      else{img.removeAttribute('src');img.hidden=true;del.hidden=true;btn.textContent='사진 넣기';}
+    }
+    show(store.get('birth_photo'));
+    btn.addEventListener('click',function(){input.click();});
+    del.addEventListener('click',function(){store.del('birth_photo');show(null);input.value='';});
+    input.addEventListener('change',function(){
+      var f=input.files&&input.files[0]; if(!f) return;
+      var url=URL.createObjectURL(f), im=new Image();
+      im.onload=function(){
+        var max=1280, w=im.naturalWidth, h=im.naturalHeight, r=Math.min(1,max/Math.max(w,h));
+        var c=document.createElement('canvas'); c.width=Math.round(w*r); c.height=Math.round(h*r);
+        c.getContext('2d').drawImage(im,0,0,c.width,c.height);
+        var v=c.toDataURL('image/jpeg',0.82);
+        store.set('birth_photo',v); show(v); URL.revokeObjectURL(url);
+      };
+      im.src=url;
+    });
+    window.__showBirthPhoto=show;
+  })();
 
   clearBtn.addEventListener('click', function () {
     store.del('baby_birth_date');
@@ -3599,6 +3644,7 @@ var SC = null;
       var nm = app.store.get('note_baby_name');
       if (nm) this.send('meta/babyName', nm);
       var br={}; ['time','weight','height','cry'].forEach(function(f){var v=app.store.get('birth_'+f); if(v) br[f]=v;}); if(Object.keys(br).length) this.send('meta/birthRecord',br);
+      var bp=app.store.get('birth_photo'); if(bp) this.send('meta/birthPhoto',bp);
       if (app.T.intensity) this.send('meta/intensity', app.T.intensity);
     },
 
@@ -3643,6 +3689,7 @@ var SC = null;
       if (k.indexOf('chk_') === 0) { this.send('checks/' + k, v === null ? null : 1); return; }
       if (k === 'baby_birth_date') { this.send('meta/birthDate', v); return; }
       if (k === 'note_baby_name') { this.send('meta/babyName', v); return; }
+      if (k==='birth_photo') { this.send('meta/birthPhoto', v); return; }
       if (k.indexOf('birth_')===0 && k!=='baby_birth_date') { var br={}; ['time','weight','height','cry'].forEach(function(f){var val=localStorage.getItem('birth_'+f); if(val) br[f]=val;}); this.send('meta/birthRecord',Object.keys(br).length?br:null); return; }
       if (k === 'cont_intensity') { this.send('meta/intensity', v); return; }
       if (k === 'cont_active_start') {
@@ -3798,6 +3845,7 @@ var SC = null;
       if ('birthDate' in obj) this.applyMetaKey('birthDate', obj.birthDate);
       if ('babyName' in obj) this.applyMetaKey('babyName', obj.babyName);
       if ('birthRecord' in obj) this.applyMetaKey('birthRecord', obj.birthRecord);
+      if ('birthPhoto' in obj) this.applyMetaKey('birthPhoto', obj.birthPhoto);
       if ('intensity' in obj) this.applyMetaKey('intensity', obj.intensity);
     },
     applyMetaKey: function (key, val) {
@@ -3834,6 +3882,11 @@ var SC = null;
           if(v){app.store.set('birth_'+pair[0],v); if(el) el.value=v;}
           else {app.store.del('birth_'+pair[0]); if(el) el.value='';}
         });
+      } else if (key === 'birthPhoto') {
+        var pv=(val||'').toString();
+        if(pv.indexOf('data:image/')===0){app.store.set('birth_photo',pv);}
+        else{app.store.del('birth_photo'); pv=null;}
+        if(window.__showBirthPhoto) window.__showBirthPhoto(pv);
       } else if (key === 'intensity') {
         if (val === '약' || val === '중' || val === '강') {
           app.store.set('cont_intensity', val);
